@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="336" viewBox="0 0 1080 336"><title>half wave</title><rect width="100%" height="100%" rx="14" fill="white"/><rect x="4" y="5" width="1072" height="326" rx="14" fill="#f5f8fa"/>
+<rect x="18" y="18" width="1044" height="300" rx="8" fill="#fff"/>
+<path stroke="#243b4c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M226 111 H780 V256 H226"/>
+<g transform="translate(493 111) rotate(0)">
+<rect x="-24" y="-21" width="48" height="42" rx="0" fill="#fff"/>
+<path stroke="#243b4c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-26 0 H-17 M17 0 H26"/>
+<path stroke="#132f45" stroke-width="3" fill="#132f45" stroke-linecap="round" stroke-linejoin="round" d="M-17 -19 L17 0 L-17 19 Z"/>
+<path stroke="#aa480c" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M17 -21 V21"/>
+</g>
+<g transform="translate(780 185) rotate(90)">
+<rect x="-51" y="-20" width="102" height="40" rx="0" fill="#fff"/>
+<path stroke="#243b4c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-53 0 H-44 L-36 -14 L-22 14 L-8 -14 L6 14 L20 -14 L34 14 L44 0 H53"/>
+</g>
+<circle cx="226" cy="111" r="6" fill="#243b4c"/>
+<circle cx="226" cy="256" r="6" fill="#243b4c"/>
+<circle cx="780" cy="111" r="6" fill="#243b4c"/>
+<circle cx="780" cy="256" r="6" fill="#243b4c"/>
+<text x="195" y="120" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="end" fill="#132f45">OUT / HI</text>
+<text x="195" y="265" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="end" fill="#132f45">LOW</text>
+<text x="195" y="192" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="24" text-anchor="end" fill="#476174">Generator</text>
+<text x="493" y="79" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#132f45">1N4004</text>
+<text x="449" y="149" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="23" text-anchor="middle" fill="#476174">A</text>
+<text x="537" y="149" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="23" text-anchor="middle" fill="#aa480c">K</text>
+<text x="814" y="194" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="24" text-anchor="start" fill="#132f45">10 kΩ</text>
+<text x="703" y="192" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="24" text-anchor="middle" fill="#006e69">Vout</text>
+<text x="703" y="156" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="24" text-anchor="middle" fill="#006e69">+</text>
+<text x="703" y="234" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="24" text-anchor="middle" fill="#006e69">−</text>
+<text x="274" y="65" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#195f9f">CH1 tip</text>
+<text x="780" y="65" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#006e69">CH2 tip</text>
+<path stroke="#195f9f" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M274 77 V110"/>
+<path stroke="#006e69" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M780 77 V110"/>
+<circle cx="274" cy="111" r="6" fill="#195f9f"/>
+<circle cx="780" cy="111" r="6" fill="#006e69"/>
+<circle cx="226" cy="111" r="22" fill="#195f9f"/>
+<text x="226" y="119" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#fff">X</text>
+<circle cx="226" cy="256" r="22" fill="#476174"/>
+<text x="226" y="264" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#fff">G</text>
+<circle cx="780" cy="111" r="22" fill="#006e69"/>
+<text x="780" y="119" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#fff">Y</text>
+<text x="522" y="300" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#476174">G  •  Both probe ground clips</text>
+<circle cx="522" cy="256" r="6" fill="#243b4c"/>
+<path stroke="#476174" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M522 256 v15"/></svg>
