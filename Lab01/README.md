@@ -60,7 +60,7 @@ Find the DC supply at the bottom of the left stack and the oscilloscope with pro
 2. Plug the DMM leads into **V/Ω** and **LO** (or **COM**). Measure each loose resistor in resistance mode and save both readings for R2 and R6. Keep the 100 Ω and 10 kΩ parts separate. Switch to **DC volts** afterward. Leave the current jacks empty throughout this lab.
 3. Keep the Zener separate from the four rectifiers. If the part number differs or is unclear, check with your instructor before Part 4. One partner wires the circuit while the other checks each connection. Swap roles after Part 2.
 
-> **Stop if a component gets hot, a supply enters constant-current mode (CC), or you are unsure about grounding.** Turn off the output and ask the instructor or TA to check the circuit. Never defeat the oscilloscope’s protective earth connection.
+> **Stop if a component gets hot, a supply enters constant-current mode (CC), or you are unsure about grounding.** Turn off the output and ask the instructor or TA to check the circuit. 
 
 <!-- page -->
 
@@ -77,7 +77,7 @@ The stripe on a 1N4004 marks the **cathode (K)**. The other end is the **anode (
 ### 1.1 · Measure the forward current without an ammeter
 
 1. Start with the **left circuit**. Wire supply positive to the unbanded end of one 1N4004. Connect its banded end to one end of the 10 kΩ resistor. Connect the other resistor lead to supply negative.
-2. With the output off, set one supply channel to **0.40 V** with a **20 mA current limit**. Ask for help if you cannot confirm the limit. Have your partner trace the complete path back to the supply.
+2. With the output off, set one supply channel to **0.40 V** with a **20 mA current limit**. Ask for help if you cannot confirm the limit.
 3. Turn the output on. Measure the actual supply voltage **Vs** across the circuit. Leave the black DMM lead at supply negative. Move the red lead to the diode–resistor junction to measure **VR** across the resistor.
 4. Repeat at **1.00 V** and **5.00 V**. Note what happens to the diode voltage as current increases.
 
