@@ -65,7 +65,7 @@ With the **DC power supply output off**, set **5.00 V** and a **200 mA** current
 1. Set the digital multimeter to DC volts. Use the voltage and common inputs throughout the lab. Place the black lead at 0 V and the red lead at G. Enable the DC power supply output. Read VGS and observe the LED.
 2. Turn off the DC power supply output. Connect IN to +5 V. Enable the DC power supply output and repeat the observations. Turn off the DC power supply output before changing any connections.
 
-✏️ **R2 · Gate control.** Report VGS and the LED state with IN disconnected and with IN at +5 V. What could happen to the gate voltage if you removed the pull-down resistor and left IN disconnected?
+✏️ **R2 · Gate control.** Report VGS and the LED state with IN disconnected and with IN at +5 V. What could happen if you remove the pull-down resistor and try connecting IN and then disconnecting it?
 
 <!-- page -->
 
