@@ -25,12 +25,12 @@
 <text x="391" y="71" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#132f45">Rs  ·  100 Ω</text>
 <text x="180" y="114" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="30" text-anchor="end" fill="#132f45">+</text>
 <text x="180" y="319" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="30" text-anchor="end" fill="#132f45">−</text>
-<text x="182" y="200" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="25" text-anchor="end" fill="#476174">DC supply</text>
+<text x="182" y="200" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="end" fill="#476174">DC power supply</text>
 <text x="182" y="234" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="23" text-anchor="end" fill="#476174">Vs</text>
 <text x="584" y="171" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="23" text-anchor="middle" fill="#aa480c">K</text>
 <text x="584" y="258" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="23" text-anchor="middle" fill="#476174">A</text>
-<text x="566" y="207" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="25" text-anchor="end" fill="#132f45">5.1 V</text>
-<text x="566" y="236" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="22" text-anchor="end" fill="#476174">Zener</text>
+<text x="566" y="207" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="25" text-anchor="end" fill="#132f45">10 V</text>
+<text x="566" y="236" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="22" text-anchor="end" fill="#476174">1N5240B</text>
 <text x="904" y="201" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="22" text-anchor="start" fill="#132f45">RL</text>
 <text x="904" y="234" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="start" fill="#132f45">10 kΩ</text>
 <text x="741" y="71" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#006e69">Vout  ·  Red lead</text>

@@ -1,260 +1,249 @@
 # Lab 1 — Diode Circuits, Rectification & Zener Regulation
 
 **MECA-213 · Electronics for Mechatronic Systems**  
-Rochester Institute of Technology · Spring 2027 · Teams of two · 110 minutes
+Rochester Institute of Technology · Spring 2027
 
 ## Introduction
 
-Can you use both halves of a sine wave to drive current through a load in just one direction? You will answer these questions by moving from one diode to a four-diode bridge. Then you will see how a reverse-biased Zener diode can limit the voltage across that same load.
+A small wind turbine powers a remote weather station. The generator produces an alternating voltage that rises and falls with wind speed. The station’s sensor electronics need a steady DC voltage. What happens to the station when a gust increases the generator voltage, or when the wind dies down?
+
+In this lab, you will investigate two stages of a power circuit. First, you will use diodes to steer current through a load in one direction. Then, in a separate DC circuit, you will test how a Zener diode responds to a rise in input voltage. A 10 kΩ resistor represents the sensor electronics. In Lab 6, you will investigate how to smooth the pulses left by rectification.
 
 **Learning objectives**
 
-- Identify a diode’s cathode and infer current from the voltage across a known resistor.
-- Trace the conducting path in each half-cycle and relate it to the height and spacing of the output pulses.
-- Measure a voltage between two ungrounded nodes with two oscilloscope channels.
-- Use measurements to distinguish voltage regulation from ordinary voltage division.
+- Relate diode orientation to the current through a load.
+- Compare the number and height of the pulses produced by two rectifier circuits.
+- Use voltage readings to explain when a Zener diode can protect a load and where its protection falls short.
 
 ## Write-Up
 
-> **✏️ Every item beginning with a pencil is required in your lab report.** Submit one report per team. Use **R1–R8** as a checklist. Report your own measurements with units and identify the traces in each figure caption.
+> **✏️ Every item that begins with a pencil must appear in your lab report.** Submit one report per team. Use **R1–R8** as your checklist. Include units with measurements and identify the traces on each oscilloscope image.
 
-✏️ **R1 · Title and introduction.** Give the lab title, both names, section, and date. In two or three sentences, state what you set out to find about rectification and voltage regulation.
+✏️ **R1 · Title and introduction.** Include the lab title, names, section, and date. In your own words, describe the two problems the weather station faces when it draws power from the generator.
 
-Collect the readings and images for **R2–R7** before dismantling each circuit. You can finish the calculations and explanations after class.
+**Results.** Follow R2–R7 in the procedure. Save your readings and the two oscilloscope images before you take the circuits apart.
 
-✏️ **R8 · Discussion and conclusion.** Use one measured comparison to explain what the bridge gains and what it costs. Then use one Zener measurement to explain the limits of voltage protection. Discuss one difference between a prediction and your data and give a plausible cause.
+✏️ **R8 · Conclusion.** Return to the weather station. If you connected a sensor directly to the unfiltered bridge, would it receive a steady voltage? Cite one observation from the lab and identify one problem that still needs to be solved.
 
 ## Pre-lab Requirements
 
-Read the syllabus safety manual. Locate the cathode band in Figure 2. Review Ohm’s law and the difference between peak and peak-to-peak voltage. Before coming to class, predict the positive peak and period of an 8 V peak-to-peak sine wave at 200 Hz with zero offset. Bring a way to save two scope images.
-
-| Time from start | Bench activity | Minutes |
-| --- | --- | ---: |
-| 0–10 | Identify the instruments and check the parts | 10 |
-| 10–30 | Part 1 · Forward and reverse bias | 20 |
-| 30–50 | Part 2 · Half-wave rectification | 20 |
-| 50–85 | Part 3 · Full-wave bridge rectification | 35 |
-| 85–105 | Part 4 · Zener regulation and protection | 20 |
-| 105–110 | Check your data and clear the bench | 5 |
-
-<!-- page -->
+Read the lab safety section of the syllabus. Review Ohm’s law and locate the cathode band in Figure 1. Sketch one cycle of a 200 Hz sine wave with an 8 V peak-to-peak amplitude and zero DC offset. Mark the positive peak and the duration of one cycle.
 
 ## Parts, Tools, and Supplies Required
 
-![Electronics bench with a stacked DC supply at left, oscilloscope at center, and solderless breadboard below.](assets/bench.jpg)
+Collect the following components from the parts drawers.
 
-*Figure 1. MECA-213 laboratory station. Source — Bench photograph provided by Haonan Peng.*
+- 4 × 1N4004 rectifier diodes
+- 1 × 1N5240B Zener diode
+- 1 × 10 kΩ resistor
+- 1 × 100 Ω resistor
 
-Find the DC supply at the bottom of the left stack and the oscilloscope with probe leads near the center. Identify the function generator by its waveform controls and **OUTPUT** connector. Find the digital multimeter (DMM) by its **V/Ω** and **LO** input jacks. Check the labels at your own station.
+Keep the 1N5240B separate from the 1N4004 diodes. Ask the instructor about any unclear markings.
 
-| Per team | What to collect |
+<!-- page -->
+
+## P1 · Forward and Reverse Bias of a Diode
+
+The 1N4004 band and the symbol’s bar mark the **cathode (K)**. The opposite end is the **anode (A)**.
+
+![Two series circuits with a 10 kΩ resistor. In forward bias the band faces the resistor. In reverse bias it faces the positive terminal of the DC power supply.](assets/diode-bias.svg)
+
+*Figure 1. Diode orientation. Source — Original MECA-213 drawing based on the [Good-Ark 1N4004 data sheet](https://goodarksemi.com/docs/datasheets/general_purpose_rectifiers/1N400x.pdf).*
+
+> **Safety.** Keep the DC power supply and function generator outputs off while wiring. If a component gets hot or the DC power supply enters constant-current mode (CC), turn off both outputs and ask for help.
+
+### 1.1 · Forward bias
+
+1. Put on safety glasses. Disconnect the function generator.
+2. Use the **V/Ω** and **LO** (or **COM**) jacks on the digital multimeter. Check the two loose resistors in resistance mode, then select **DC volts**. Keep the current jacks empty throughout the lab.
+3. Connect the positive terminal of the DC power supply to the unbanded end of a 1N4004. Connect the 10 kΩ resistor from the banded end to the negative terminal of the DC power supply.
+4. Keep the digital multimeter across the resistor for P1. Place the red lead at the diode–resistor junction and the black lead at the negative DC power supply terminal.
+5. With the **DC power supply output off**, set **0.40 V** and a **200 mA (0.200 A)** current limit. Enable the DC power supply output. Read VR at **0.40 V**, **1.00 V**, and **5.00 V**.
+
+### 1.2 · Reverse bias
+
+Turn **off the DC power supply output**. Reverse only the diode. Enable the DC power supply output at **5.00 V** and read VR again. Turn off the DC power supply output and disconnect its leads.
+
+✏️ **R2 · Diode measurements.** Complete the table using **I = |VR| / 10 kΩ** and, for forward bias, **VF = Vs − VR**. Explain the difference between the two 5 V readings.
+
+| Diode orientation | Set voltage Vs (V) | Measured VR (V) | Calculated I (mA) | Forward drop VF (V) |
+| --- | ---: | ---: | ---: | ---: |
+| Forward | 0.40 | | | |
+| Forward | 1.00 | | | |
+| Forward | 5.00 | | | |
+| Reverse | 5.00 | | | — |
+
+Volts divided by kilohms give milliamps. A zero reading can indicate a signal below the digital multimeter’s resolution.
+
+<!-- page -->
+
+## P2 · Half-Wave Rectification
+
+Use the same diode and 10 kΩ resistor. The function generator will emulate the alternating voltage from the wind turbine. The oscilloscope will show the input and the load voltage at the same time.
+
+![Function generator HI and CH1 at X, cathode and CH2 at Y, and the load between Y and G. Function generator LOW and both oscilloscope ground clips connect to G.](assets/half-wave.svg)
+
+*Figure 2. Half-wave rectifier with oscilloscope probe positions. Source — Original MECA-213 drawing.*
+
+### 2.1 · Circuit and instrument setup
+
+1. Confirm that the DC power supply is disconnected. With the **function generator output off**, restore the forward orientation from P1. The banded end of the diode faces the load at **Y**.
+2. Connect the function generator’s main output **HI to X** and **LOW to G**. Connect both oscilloscope probe ground clips to **G**. Place the channel 1 (CH1) probe tip at **X** and the channel 2 (CH2) probe tip at **Y**.
+3. Set both probes to 10× and match the attenuation settings on the oscilloscope. Use the settings below. If the function generator has only a 50 Ω load setting, start at **4 Vpp** and check the actual voltage on CH1.
+
+| Instrument or control | Setting |
 | --- | --- |
-| Instruments | Adjustable DC supply, function generator, two-channel oscilloscope, DMM |
-| Leads | Two matched 10× probes with ground clips, BNC-to-clip generator cable, supply leads, DMM leads |
-| Components | Four 1N4004 diodes, one 5.1 V BZX55C5V1 Zener diode, one 10 kΩ load resistor (¼ W or higher), one 100 Ω series resistor (½ W) |
-| Work area | Solderless breadboard, jumpers, safety glasses for both partners |
+| Function generator | Sine wave, 200 Hz, 8 Vpp, 0 V offset, High-Z load setting |
+| Oscilloscope inputs | DC coupling, high impedance, 10× probe setting |
+| Vertical scale | CH1 at 2 V/div, CH2 at 1 V/div, both zero markers centered |
+| Horizontal scale and trigger | 1 ms/div, CH1 rising edge, trigger level near 0 V |
 
-### Before you connect power · 10 min
+Enable the **function generator output**. Verify that CH1 swings from about **−4 V to +4 V**. If the amplitude is off by a factor of two or ten, check the settings before continuing.
 
-1. Put on safety glasses. Keep both source outputs **off**. Use only one source at a time. Disconnect it before switching sources or changing the wiring.
-2. Plug the DMM leads into **V/Ω** and **LO** (or **COM**). Measure each loose resistor in resistance mode and save both readings for R2 and R6. Keep the 100 Ω and 10 kΩ parts separate. Switch to **DC volts** afterward. Leave the current jacks empty throughout this lab.
-3. Keep the Zener separate from the four rectifiers. If the part number differs or is unclear, check with your instructor before Part 4. One partner wires the circuit while the other checks each connection. Swap roles after Part 2.
+### 2.2 · Waveform measurements
 
-> **Stop if a component gets hot, a supply enters constant-current mode (CC), or you are unsure about grounding.** Turn off the output and ask the instructor or TA to check the circuit. 
+Find one complete input cycle on CH1, from one rising zero crossing to the next. At 200 Hz, one cycle spans **5 ms**, or five horizontal divisions at 1 ms/div. Look at CH2 over the same interval.
 
-<!-- page -->
+Read the load peak from the oscilloscope grid. Count the vertical divisions from the CH2 zero marker to the top of a pulse and multiply by the **CH2 volts per division**. For example, 2.5 divisions at 1 V/div represent 2.5 V.
 
-## Part 1 · Which way does the diode conduct?
+✏️ **R3 · Half-wave waveform.** Include a screenshot or clear photograph showing both traces, their scales, and at least one full input cycle. Mark one input cycle and the peak load voltage. Which half of the input cycle produces a load pulse? Explain your observation using the orientation of the diode.
 
-**20 min · DC supply and DMM**
+**Optional.** Try the oscilloscope’s voltage cursors or automatic peak measurement to refine your grid reading. Check which channel the measurement uses.
 
-The stripe on a 1N4004 marks the **cathode (K)**. The other end is the **anode (A)**. In Figure 2 the colored bar in the symbol and the band on the part identify the same end. A forward-biased diode can conduct appreciable current when its anode is more positive than its cathode.
-
-![Forward circuit with the band toward the resistor and reverse circuit with the band toward the positive supply. Both use a 10 kΩ resistor.](assets/diode-bias.svg)
-
-*Figure 2. Flip only the diode. Source — Original MECA-213 drawing. Band convention from the [Good-Ark 1N4004 data sheet](https://goodarksemi.com/docs/datasheets/general_purpose_rectifiers/1N400x.pdf).*
-
-### 1.1 · Measure the forward current without an ammeter
-
-1. Start with the **left circuit**. Wire supply positive to the unbanded end of one 1N4004. Connect its banded end to one end of the 10 kΩ resistor. Connect the other resistor lead to supply negative.
-2. With the output off, set one supply channel to **0.40 V** with a **20 mA current limit**. Ask for help if you cannot confirm the limit.
-3. Turn the output on. Measure the actual supply voltage **Vs** across the circuit. Leave the black DMM lead at supply negative. Move the red lead to the diode–resistor junction to measure **VR** across the resistor.
-4. Repeat at **1.00 V** and **5.00 V**. Note what happens to the diode voltage as current increases.
-
-### 1.2 · Reverse the diode
-
-Turn the output off. Flip just the diode as shown on the right. Keep the DMM polarity unchanged. Repeat the measurements at **5.00 V**, then turn the output off and disconnect the supply.
-
-✏️ **R2 · Diode measurements.** Include your measured load resistance and a completed table. Define VAK as anode voltage minus cathode voltage. Find current magnitude from **I = VR / R** with the shown polarity. Use **VAK = Vs − VR** for the forward rows and **VAK = VR − Vs** for the reversed row. Explain the difference between the two 5 V readings. If VR reads zero, report the meter resolution. Can you rule out a smaller leakage current?
-
-| Orientation | Set Vs (V) | Measured Vs (V) | VR (V) | VAK (V) | I (µA) |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Forward | 0.40 | | | | |
-| Forward | 1.00 | | | | |
-| Forward | 5.00 | | | | |
-| Reverse | 5.00 | | | | |
-
-**Unit check.** A voltage in volts divided by a resistance in kilohms gives current in milliamps. Multiply by 1,000 to express it in microamps.
+Turn **off the function generator output**. Keep the function generator settings for P3.
 
 <!-- page -->
 
-## Part 2 · What happens to the negative half-cycle?
+## P3 · Full-Wave Bridge Rectification
 
-**20 min · Function generator and oscilloscope**
+### 3.1 · Bridge construction
 
-Restore the forward orientation from Part 1. The generator now drives the circuit. **X** is the input, **Y** is the output, and **G** is the shared reference. The output is the voltage across the same 10 kΩ load. We will add filtering in Lab 6. For now, leave the pulses visible.
+With the **function generator output off**, disconnect the function generator and oscilloscope probes. Remove the half-wave circuit. Use all four 1N4004 diodes and the same 10 kΩ load. The function generator connects across **X and G**. The load connects across **P and N**.
 
-![Generator HI and CH1 tip at X, diode band and CH2 tip at Y, load from Y to G, generator LOW and both ground clips at G.](assets/half-wave.svg)
+![Bridge circuit with two cathodes at P, two anodes at N, and the 10 kΩ load connected from P to N. Both oscilloscope ground clips connect to G.](assets/bridge.svg)
 
-*Figure 3. Half-wave rectifier and probe connections. Source — Original MECA-213 drawing.*
+*Figure 3. Full-wave bridge and load connections. Source — Original MECA-213 drawing. See the [Analog Devices bridge overview](https://www.analog.com/en/resources/glossary/full-bridge-rectifier.html).*
 
-### 2.1 · Set up and verify the input
+![Breadboard layout with P and X on opposite sides of row 10 and G and N on opposite sides of row 16. Each diode band marks its cathode.](assets/bridge-breadboard.svg)
 
-1. Check that the DC supply leads are disconnected. With the generator output off, connect **HI to X** and **LOW to G**. Use the main waveform output, not the sync connector.
-2. Attach **both probe ground clips to G**. Put the CH1 tip at X and the CH2 tip at Y. Make sure the diode band faces Y. Match each probe’s 10× switch to its channel’s 10× setting.
-3. Apply the settings below. If only a 50 Ω setting is available, start at **4 Vpp** and verify the waveform on CH1.
+*Figure 4. Example breadboard layout. Source — Original MECA-213 drawing. The light stripe on each diode marks its cathode.*
 
-| Control | Starting setting |
-| --- | --- |
-| Generator | Sine, 200 Hz, 0 V offset, High-Z load setting, 8.0 Vpp |
-| CH1 and CH2 | DC coupling, high-impedance inputs, 1 V/div, zero markers aligned |
-| Time and trigger | 1 ms/div, rising edge on CH1, trigger level near 0 V |
+On each numbered row, holes **a–e** form one connected group and **f–j** form another. The center gap separates them. If your breadboard has different labels, follow the node names in Figure 3.
 
-**Verify the amplitude.** Enable the generator. Check that CH1 swings from about **−4 V to +4 V**. If it does not, check the load and probe settings first. Record the actual positive input peak for your comparison.
-
-### 2.2 · Measure the output
-
-Find the CH2 zero marker. With voltage cursors, measure from zero to the positive crest. With time cursors, measure from one output crest to the next. Use the same two measurements again in Part 3. A scope’s peak-to-peak readout alone does not tell you where zero is.
-
-✏️ **R3 · Half-wave capture.** Include one screenshot or clear photograph showing both traces over at least two input cycles. Label CH1 and CH2, voltage and time scales, input and output positive peaks, and output pulse spacing. During which half-cycle does the diode conduct? Use the traces to support your answer.
-
-**Before moving on**, verify that the image is readable. Turn off the generator output. Leave the frequency, offset, and amplitude settings unchanged.
-
-<!-- page -->
-
-## Part 3 · Can both half-cycles drive the load?
-
-**35 min total · Allow 20 min for wiring and 15 min for measurements**
-
-### 3.1 · Build a four-diode bridge
-
-With the generator off and its leads disconnected, remove the half-wave circuit. Keep the 10 kΩ load and add three more 1N4004s. The generator connects across **X and G**. The resistor connects across a different pair of nodes, **P and N**.
-
-![Bridge schematic with four 1N4004 diodes. P joins the cathodes of D1 and D2. N joins the anodes of D3 and D4. The load connects P to N.](assets/bridge.svg)
-
-*Figure 4. P and N are the two ends of the load. Source — Original MECA-213 drawing. See the [Analog Devices bridge overview](https://www.analog.com/en/resources/glossary/full-bridge-rectifier.html).*
-
-![Top-down breadboard layout. P and X are on the left and right of row 10, respectively. G and N are on the left and right of row 16.](assets/bridge-breadboard.svg)
-
-*Figure 5. One possible layout viewed from above. Source — Original MECA-213 drawing. The light stripe on each black body marks the cathode.*
-
-Use a section where holes **a–e** in one row are connected and **f–j** form a separate group across the center gap. Use node names if your labels differ. Keep bare leads from touching. The resistor’s color bands may differ from the drawing.
-
-| Device | Anode · no band | Cathode · band |
+| Diode | Anode · no band | Cathode · band |
 | --- | --- | --- |
 | D1 | X · h10 | P · c10 |
 | D2 | G · b16 | P · b10 |
 | D3 | N · i16 | X · i10 |
 | D4 | N · h16 | G · c16 |
 
-Connect the **10 kΩ resistor from e10 (P) to f16 (N)**. Check that two bands meet at P and two unbanded leads meet at N. Leave the output off until you complete the grounding check below.
+Connect the **10 kΩ resistor from e10 (P) to f16 (N)**. Check that two bands meet at P and two unbanded leads meet at N. Keep bare leads from touching.
 
 <!-- page -->
 
-### 3.2 · Measure across the bridge without shorting it
+### 3.2 · Bridge output measurements
 
-> **Both scope ground clips go to G. Never attach a ground clip to P or N.** The two probe grounds share an electrical connection. Grounding N while G is grounded would join two different bridge nodes and could short the source through a diode during part of the cycle.
+> **Connect both oscilloscope ground clips to G. Never clip either one to P or N.** The oscilloscope ground clips share a connection. Attaching one to N can short part of the bridge through the function generator ground.
 
-1. Connect generator **HI to X (j10)** and **LOW to G (a16)**. Clip onto separate short jumpers. Place both ground clips at **G** using **d16 and e16**.
-2. To check the input, put the CH1 tip on X (g10). Briefly enable the output and save the measured input peak for R5. Check the period. Check for a clean 200 Hz sine wave near 8 Vpp. **Turn the output off** before moving the tips.
-3. Move the **CH1 tip to P (a10)**. Put the **CH2 tip at N (j16)**. Check the two ground clips again. Use the same probe attenuation, DC coupling, and vertical scale on both channels.
-4. Turn on the output. Select **Math → Subtract → CH1 − CH2**. This gives the voltage across the load because **(VP − VG) − (VN − VG) = VP − VN**. Trigger on a rising CH1 edge near +1 V if the display drifts.
-5. Find the **Math trace’s own zero marker**. Adjust its scale and position so you can see the entire trace. Use cursors on Math to measure the positive peak and the time between adjacent crests. If automatic measurements cannot select Math, use the grid and its displayed scales.
+1. With the **function generator output off**, connect **HI to X (j10)** and **LOW to G (a16)**. Connect both oscilloscope ground clips to **G (d16 and e16)** using short jumpers.
+2. Place the **CH1 tip at P (a10)** and the **CH2 tip at N (j16)**. Set both channels to **1 V/div**, DC coupling, and 10×. Align both zero markers on the same center line. Keep the horizontal scale at **1 ms/div**.
+3. Enable the **function generator output** with the P2 settings. If the traces drift, trigger on a rising CH1 edge near +1 V.
 
-✏️ **R4 · Bridge capture.** Include one readable scope image showing CH1, CH2, and Math. Identify the subtraction order, zero reference, and scales. Mark the Math peak and crest spacing. Explain why CH1 alone does not give the load voltage.
+The two traces show the voltages at opposite ends of the load. At any instant, **the vertical distance from CH2 up to CH1 gives the load voltage**. Read both traces along the same vertical grid line.
 
-### 3.3 · Compare the two rectifiers
+![A vertical arrow between the two traces at the same instant spans two divisions. At 1 volt per division, the voltage across the load is 2 volts.](assets/read-the-grid.svg)
 
-✏️ **R5 · Current paths and waveform comparison.** Trace a complete path through the bridge for **X above G** and a second path for **X below G**. Name the two conducting diodes in each path and show the current direction through the resistor. Use your data to complete the table. Calculate the pulse frequency as **1,000 / spacing in ms**. Divide each peak loss by the number of conducting diodes in that path. Compare both results with your 5 V forward drop from Part 1.
+*Figure 5. Example of a single grid reading. Source — Original MECA-213 illustration with sample values.*
 
-| Quantity | Half-wave | Bridge |
+Find the widest gap and multiply its height in divisions by the vertical scale. Each time the gap widens and closes, the load receives one pulse. Start where the traces meet and count the pulses over **five horizontal divisions** (one input cycle).
+
+✏️ **R4 · Bridge waveform.** Include one oscilloscope image with both traces and scales visible. Mark a five-division interval, count the load pulses in it, and draw a vertical line showing where you read the peak load voltage. Label the line with your voltage reading.
+
+**Optional.** Use the oscilloscope’s voltage cursors to check the gap at the instant you marked.
+
+### 3.3 · Rectifier comparison
+
+✏️ **R5 · Rectifier trade-offs.** Complete the table from your two images. Which circuit delivers pulses more often? Which gives a higher peak? Relate the peak difference to the number of diodes conducting at once. For the weather station, describe one advantage and one drawback of choosing the bridge.
+
+| Observation | Half-wave rectifier | Bridge rectifier |
 | --- | ---: | ---: |
-| Measured positive input peak (V) | | |
-| Measured positive load peak (V) | | |
-| Input peak minus load peak (V) | | |
-| Time between load crests (ms) | | |
-| Load pulse frequency (Hz) | | |
+| Load pulses per input cycle | | |
+| Peak load voltage (V) | | |
 
-**Disconnect the AC setup.** Disable the generator. Remove its cable and both probes from the board before connecting the supply in Part 4.
+Turn **off the function generator output**. Disconnect the function generator and both oscilloscope probes before connecting the DC power supply.
 
 <!-- page -->
 
-## Part 4 · How well does a Zener limit voltage?
+## P4 · Zener Voltage Regulation and Protection
 
-**20 min · DC supply and DMM**
+Simulate a gust by increasing the DC power supply voltage. Use the 10 kΩ resistor as the load. Keep actual sensors and microcontrollers disconnected.
 
-A sensor input may need protection from an excessive voltage. You will model the input with a 10 kΩ resistor and compare the load voltage with and without a Zener. No microcontroller is connected in this experiment.
+![A 100 Ω resistor connects the DC power supply positive terminal to Vout. The 1N5240B cathode is at Vout and its anode is at return. The 10 kΩ load and digital multimeter span the same two points.](assets/zener.svg)
 
-![Supply positive feeds a 100 Ω resistor. The 5.1 V Zener cathode and 10 kΩ load share the output. The Zener anode and the other load lead return to supply negative.](assets/zener.svg)
+*Figure 6. Zener shunt regulator. Source — Original MECA-213 drawing. Device specifications from the [onsemi 1N5240B data sheet](https://www.onsemi.com/download/data-sheet/pdf/1n5221b-d.pdf).*
 
-*Figure 6. Shunt regulator. Source — Original MECA-213 drawing. Device ratings from the [Vishay BZX55 data sheet](https://www.vishay.com/docs/85604/bzx55.pdf).*
+> **Change the DC power supply current limit to 30 mA (0.030 A) for P4.** This limits heating if a wiring error places the full input voltage across the 100 Ω resistor.
 
-### 4.1 · First measure the unprotected load
+### 4.1 · Load voltage without the Zener diode
 
-1. Remove the bridge. Build Figure 6 **without the Zener**. Use the **100 Ω, ½ W** resistor in series with the supply and the **10 kΩ** load from Vout to return. Check that you have not swapped them.
-2. Set the supply to **6.50 V**, limit **20 mA**. In DC volts, measure the actual input and the voltage across the load. Turn off the output.
+1. With the **DC power supply output off**, remove the bridge. Build Figure 6 **without the Zener diode**. Connect the 100 Ω resistor from the positive DC power supply terminal to Vout and the 10 kΩ load from Vout to the negative terminal.
+2. Set the digital multimeter to **DC volts**. Place the red lead at Vout and the black lead at the negative DC power supply terminal. **Leave both leads in place for all three readings.**
+3. Set the DC power supply to **12.10 V** and verify the **30 mA** limit. Enable the DC power supply output, read Vout, then switch the DC power supply output off.
 
-### 4.2 · Add the Zener in reverse bias
+### 4.2 · Load voltage with the Zener diode
 
-1. Connect the Zener **band to Vout** and its unbanded end to supply negative. Keep the 100 Ω resistor in place. **Never connect the Zener directly across the supply.**
-2. With the output off, set **4.00 V**. Turn it on. Measure Vs and Vout. Repeat at **5.60 V** and **6.50 V**. Stop at 6.50 V. If the supply shows CC, disable it and check the wiring with the instructor.
-3. Turn off the supply. This Zener is rated at 5.1 V at **5 mA**. Voltage varies with current and device.
+With the **DC power supply output off**, place the **1N5240B** across the load, banded end at Vout and unbanded end at the negative DC power supply terminal. Keep the 100 Ω resistor in series.
 
-✏️ **R6 · Regulation data.** Include both measured resistor values and the table. For the last two rows, calculate **Is = (Vs − Vout) / Rs**, **IL = Vout / RL**, and **IZ = Is − IL** using your measured values. Use volts and ohms to obtain amperes, then convert to mA.
+Set the DC power supply to **11.00 V**. Enable the DC power supply output and read Vout. Increase the setting to **12.10 V**, read Vout again, then turn off the DC power supply output.
 
-| Zener | Set Vs (V) | Measured Vs (V) | Vout (V) | Is (mA) | IL (mA) | IZ (mA) |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| Absent | 6.50 | | | — | — | — |
-| Installed | 4.00 | | | — | — | — |
-| Installed | 5.60 | | | | | |
-| Installed | 6.50 | | | | | |
+✏️ **R6 · Output voltage.** Enter the three digital multimeter readings in the table.
 
-✏️ **R7 · Protection check.** At 6.50 V, how much did adding the Zener reduce Vout? Compare the changes in Vs and Vout between the last two rows. Explain the role of Rs. Would you rely on this circuit alone to keep a device below a strict 5.00 V maximum? Use your data and the specified **4.8–5.4 V at 5 mA** range.
+| Zener diode | DC power supply setting (V) | Measured Vout (V) |
+| --- | ---: | ---: |
+| Removed | 12.10 | |
+| Installed | 11.00 | |
+| Installed | 12.10 | |
+
+✏️ **R7 · Benefits, limits, and applications.** How did adding the Zener affect Vout at 12.10 V? With the Zener installed, how much did Vout change when the input rose by 1.10 V? The 1N5240B is specified at **9.5–10.5 V at a test current of 20 mA**. Can it guarantee a 10.00 V ceiling? Explain the role of the 100 Ω resistor. Give one practical application and explain the benefit.
 
 <!-- page -->
 
-## Before You Leave · 5 min
+## Before You Leave
 
-1. Switch off both outputs and disconnect the supply and generator. Check that both partners have access to the two scope images, resistor values, and readings for R2–R7. Verify that the scales and zero markers are legible.
-2. Disassemble the circuit. Return the Zener and the 1N4004s to their correct bins. Give unidentified parts to the instructor or TA.
-3. Return the DMM to DC voltage mode. Coil the leads, return the probes, and clear the work surface.
+1. Turn off the DC power supply output and the function generator output. Disconnect both instruments from the breadboard.
+2. Confirm that you saved both oscilloscope images with readable scales and all voltage readings for R2 and R6.
+3. Disassemble the circuits. Return the 1N4004 diodes and the 1N5240B to their separate drawers. Give unidentified components to the instructor.
+4. Leave the digital multimeter in DC voltage mode. Return the probes and clear the work surface.
 
 ## Frequently Asked Questions
 
-### Why does the generator say 8 Vpp while the scope shows nearly 16 Vpp?
+### The DC power supply displays CC
 
-A generator configured for a 50 Ω load may deliver nearly twice the displayed amplitude into a high-impedance circuit. Disable its output, select High-Z if available, and verify the waveform on CH1. If the discrepancy is tenfold, check the probe switch and channel attenuation.
+Turn off the DC power supply output. Check the resistor values, look for wires sharing a breadboard row unintentionally, and check the diode orientation. Ask the instructor to review the circuit before reapplying power. Do not raise the current limit to clear the warning.
 
-### Why is the half-wave output almost zero?
+### The oscilloscope displays nearly 16 Vpp for an 8 Vpp setting
 
-Check the input on CH1 first. If it looks right, follow the path from X through the diode to Y and through the resistor to G. Check that the two diode leads are in different connected groups. If only the negative half appears, inspect the band direction.
+A function generator set for a 50 Ω load may deliver twice the displayed amplitude into a high-impedance circuit. Turn off the function generator output, check the load setting, and repeat the input check in P2. If the error is a factor of ten, check both the probe switch and the oscilloscope channel setting.
 
-### Why do I still see only one pulse per input period on the bridge?
+### The half-wave output is missing or points downward
 
-Make sure you are reading **Math**, not one channel. With power off, check all four bands against Figure 5. A missing conduction path can remove alternate pulses. Verify that G and N have not been joined by a ground clip or a jumper.
+Verify the input at X. Turn off the function generator output and check that the diode leads are in different connected groups. The band should face Y. Check that the 10 kΩ resistor connects Y to G.
 
-### Why is the Math trace upside down or unstable?
+### The two bridge traces appear on opposite sides of zero
 
-Check the tip positions and subtraction order. CH1 goes to P and CH2 to N. Match the probe factors. Trigger from CH1 near +1 V and ensure that channel inversion is off. Do not move a ground clip to change the sign.
+Each oscilloscope channel measures one end of the resistor relative to G. Look at the gap between the traces at the same instant. Check that the zero markers coincide, both channels use the same volts per division, and neither channel is inverted. Leave both ground clips at G.
 
-### Why is my Zener output near a normal forward diode drop?
+### The bridge shows a large gap during only one half-cycle
 
-Turn off the output. Check the band and confirm that the component is a Zener. A forward-connected Zener behaves like an ordinary forward-biased diode. If the output instead follows the supply at every setting, check whether the Zener actually spans the load.
+Turn off the function generator output and check D1 through D4 against Figure 4. Inspect both sides of the breadboard’s center gap. One reversed or disconnected diode can interrupt one of the two conduction paths.
+
+### The Zener circuit gives a reading below 1 V at both settings
+
+Turn off the DC power supply output and check the band. A forward-biased Zener diode behaves like a forward-biased rectifier diode. Verify that the 100 Ω resistor is in series and that the 10 kΩ load is in parallel with the 1N5240B.
 
 ## Instrument References
 
-- [Keysight · Output load termination](https://helpfiles.keysight.com/Standalone_BenchVueSoftware_PW_HelpFiles/PWFGApp/Content/Configure%20Waveforms/Waveform%20Configuration/Output%20Load%20Termination.htm)
-- [Tektronix · Differential measurement with two passive probes](https://www.tek.com/en/support/faqs/how-can-i-make-differential-measurement-passive-probes)
+- [Keysight · Function generator output load termination](https://helpfiles.keysight.com/Standalone_BenchVueSoftware_PW_HelpFiles/PWFGApp/Content/Configure%20Waveforms/Waveform%20Configuration/Output%20Load%20Termination.htm)
 - [Tektronix · Oscilloscope grounding and operator protection](https://www.tek.com/en/documents/technical-brief/floating-oscilloscope-measurements-and-operator-protection)
 
 ---

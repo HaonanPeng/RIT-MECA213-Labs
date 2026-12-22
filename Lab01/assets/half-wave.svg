@@ -17,7 +17,7 @@
 <circle cx="780" cy="256" r="6" fill="#243b4c"/>
 <text x="195" y="120" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="end" fill="#132f45">OUT / HI</text>
 <text x="195" y="265" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="end" fill="#132f45">LOW</text>
-<text x="195" y="192" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="24" text-anchor="end" fill="#476174">Generator</text>
+<text x="195" y="192" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="17" text-anchor="end" fill="#476174">Function generator</text>
 <text x="493" y="79" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#132f45">1N4004</text>
 <text x="449" y="149" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="23" text-anchor="middle" fill="#476174">A</text>
 <text x="537" y="149" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="23" text-anchor="middle" fill="#aa480c">K</text>

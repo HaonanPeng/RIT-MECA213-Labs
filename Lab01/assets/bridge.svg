@@ -47,9 +47,9 @@
 <text x="749" y="349" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#fff">N</text>
 <text x="241" y="86" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="25" text-anchor="end" fill="#006e69">CH1 tip</text>
 <text x="241" y="116" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="22" text-anchor="end" fill="#476174">Load +</text>
-<text x="800" y="86" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="25" text-anchor="start" fill="#195f9f">Generator HI</text>
+<text x="800" y="86" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="21" text-anchor="start" fill="#195f9f">Function generator HI</text>
 <text x="800" y="116" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="22" text-anchor="start" fill="#476174">AC input</text>
-<text x="241" y="333" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="end" fill="#476174">Generator LOW</text>
+<text x="241" y="333" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="18" text-anchor="end" fill="#476174">Function generator LOW</text>
 <text x="241" y="363" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="22" text-anchor="end" fill="#476174">Both ground clips</text>
 <text x="800" y="340" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="25" text-anchor="start" fill="#aa480c">CH2 tip</text>
 <text x="800" y="370" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="22" text-anchor="start" fill="#476174">Load −</text>
