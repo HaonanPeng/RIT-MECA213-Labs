@@ -106,7 +106,7 @@ Find one complete input cycle on CH1, from one rising zero crossing to the next.
 
 Read the load peak from the oscilloscope grid. Count the vertical divisions from the CH2 zero marker to the top of a pulse and multiply by the **CH2 volts per division**. For example, 2.5 divisions at 1 V/div represent 2.5 V.
 
-✏️ **R3 · Half-wave waveform.** Include a screenshot or clear photograph showing both traces, their scales, and at least one full input cycle. Mark one input cycle and the peak load voltage. Which half of the input cycle produces a load pulse? Explain your observation using the orientation of the diode.
+✏️ **R3 · Half-wave waveform.** Include a screenshot or clear photograph showing both traces, their scales, and at least one full input cycle. Mark one input cycle and the **CH2 peak load voltage**. Which half of the input cycle produces a load pulse? Explain your observation using the orientation of the diode.
 
 **Optional.** Try the oscilloscope’s voltage cursors or automatic peak measurement to refine your grid reading. Check which channel the measurement uses.
 
@@ -141,31 +141,28 @@ Connect the **10 kΩ resistor from e10 (P) to f16 (N)**. Check that two bands me
 
 <!-- page -->
 
-### 3.2 · Bridge output measurements
+### 3.2 · Measure the bridge output with Math
 
-> **Connect both oscilloscope ground clips to G. Never clip either one to P or N.** The oscilloscope ground clips share a connection. Attaching one to N can short part of the bridge through the function generator ground.
+> **Keep both ground clips at G.** Clipping either one to P or N can short part of the bridge through the function generator ground.
 
-1. With the **function generator output off**, connect **HI to X (j10)** and **LOW to G (a16)**. Connect both oscilloscope ground clips to **G (d16 and e16)** using short jumpers.
-2. Place the **CH1 tip at P (a10)** and the **CH2 tip at N (j16)**. Set both channels to **1 V/div**, DC coupling, and 10×. Align both zero markers on the same center line. Keep the horizontal scale at **1 ms/div**.
-3. Enable the **function generator output** with the P2 settings. If the traces drift, trigger on a rising CH1 edge near +1 V.
+1. With the **function generator output off**, connect HI to **X (j10)** and LOW to **G (a16)**. Use short jumpers for both probe grounds at **G (d16 and e16)**.
+2. Put the **CH1 tip at P (a10)** and the **CH2 tip at N (j16)**. Set both channels to **2 V/div**, DC coupling and 10×. Check both probe switches for 10×. Set the time base to **1 ms/div**.
+3. Enable the P2 sine wave (**200 Hz, 8 Vpp, 0 V offset**). Trigger on a rising CH1 edge near +1 V.
+4. Press **Math**. Select **−** for Operator, **1** for Source 1 and **2** for Source 2. Set the **Math scale to 1 V/div** and center its 0 V marker.
 
-The two traces show the voltages at opposite ends of the load. At any instant, **the vertical distance from CH2 up to CH1 gives the load voltage**. Read both traces along the same vertical grid line.
+CH1 and CH2 measure P and N relative to G. The **white Math trace (CH1 − CH2)** shows the voltage across the load. Read its own scale at the bottom of the screen.
 
-![A vertical arrow between the two traces at the same instant spans two divisions. At 1 volt per division, the voltage across the load is 2 volts.](assets/read-the-grid.svg)
+![Yellow CH1 and green CH2 alternate. The white Math trace shows the load voltage. A bracket marks five horizontal divisions, and an arrow runs from Math zero to a peak.](assets/bridge-math.svg)
 
-*Figure 5. Example of a single grid reading. Source — Original MECA-213 illustration with sample values.*
+*Figure 5. Reading the bridge output. Source — MECA-213 illustration based on a Keysight DSOX1204A lab measurement.*
 
-Find the widest gap and multiply its height in divisions by the vertical scale. Each time the gap widens and closes, the load receives one pulse. Start where the traces meet and count the pulses over **five horizontal divisions** (one input cycle).
-
-✏️ **R4 · Bridge waveform.** Include one oscilloscope image with both traces and scales visible. Mark a five-division interval, count the load pulses in it, and draw a vertical line showing where you read the peak load voltage. Label the line with your voltage reading.
-
-**Optional.** Use the oscilloscope’s voltage cursors to check the gap at the instant you marked.
+✏️ **R4 · Bridge waveform.** Save one image showing CH1, CH2, Math and their scales. Mark **5 ms** (five divisions) and count the **Math** pulses in that interval. Draw an arrow from Math 0 V to a peak. Multiply its height in divisions by **Math V/div** and label the arrow with the result in volts.
 
 ### 3.3 · Rectifier comparison
 
-✏️ **R5 · Rectifier trade-offs.** Complete the table from your two images. Which circuit delivers pulses more often? Which gives a higher peak? Relate the peak difference to the number of diodes conducting at once. For the weather station, describe one advantage and one drawback of choosing the bridge.
+✏️ **R5 · Rectifier trade-offs.** Use **CH2 from R3** and **Math from R4** to fill in the table. Which circuit produces more pulses per cycle? Which has the higher peak? Relate the peaks to the number of conducting diodes. Give one benefit and one drawback of the bridge for the weather station.
 
-| Observation | Half-wave rectifier | Bridge rectifier |
+| Observation | Half-wave (R3 · CH2) | Bridge (R4 · Math) |
 | --- | ---: | ---: |
 | Load pulses per input cycle | | |
 | Peak load voltage (V) | | |
@@ -229,13 +226,17 @@ A function generator set for a 50 Ω load may deliver twice the displayed amplit
 
 Verify the input at X. Turn off the function generator output and check that the diode leads are in different connected groups. The band should face Y. Check that the 10 kΩ resistor connects Y to G.
 
-### The two bridge traces appear on opposite sides of zero
+### The Math pulses point down or alternate in height
 
-Each oscilloscope channel measures one end of the resistor relative to G. Look at the gap between the traces at the same instant. Check that the zero markers coincide, both channels use the same volts per division, and neither channel is inverted. Leave both ground clips at G.
+Check that the display reads **f(t) = Ch1 − Ch2**. Confirm CH1 is at P and CH2 is at N. Check that both probe switches and channel settings match at 10×. Use DC coupling and turn off Invert on both channels.
 
-### The bridge shows a large gap during only one half-cycle
+### The peak reading disagrees with the Math trace
 
-Turn off the function generator output and check D1 through D4 against Figure 4. Inspect both sides of the breadboard’s center gap. One reversed or disconnected diode can interrupt one of the two conduction paths.
+**Pk-Pk(1)** measures the peak-to-peak voltage on CH1. For R4, count divisions from the Math zero marker to a Math peak. Use the scale next to **f(t)** at the bottom of the screen.
+
+### The bridge produces a pulse on only one half-cycle
+
+Turn off the function generator output and check D1 through D4 against Figure 4. A reversed or disconnected diode can interrupt one of the two conduction paths.
 
 ### The Zener circuit gives a reading below 1 V at both settings
 
@@ -243,6 +244,7 @@ Turn off the DC power supply output and check the band. A forward-biased Zener d
 
 ## Instrument References
 
+- [Keysight · DSOX1204A/G User’s Guide, pp. 14 and 44 (grounds and Math)](https://www.keysight.com/us/en/assets/9018-04786/user-manuals/9018-04786.pdf)
 - [Keysight · Function generator output load termination](https://helpfiles.keysight.com/Standalone_BenchVueSoftware_PW_HelpFiles/PWFGApp/Content/Configure%20Waveforms/Waveform%20Configuration/Output%20Load%20Termination.htm)
 - [Tektronix · Oscilloscope grounding and operator protection](https://www.tek.com/en/documents/technical-brief/floating-oscilloscope-measurements-and-operator-protection)
 
