@@ -1,33 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="302" viewBox="0 0 1100 302"><title>current paths</title><rect width="100%" height="100%" rx="14" fill="white"/><rect x="0" y="0" width="1100" height="302" rx="12" fill="#f5f8fa"/>
-<rect x="10" y="10" width="1080" height="282" rx="9" fill="#fff"/>
-<text x="209" y="56" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#132f45">Base path  ·  ON</text>
-<text x="246" y="180" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#132f45">Collector path  ·  ON</text>
-<path stroke="#243b4c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M123 111 H810"/>
-<text x="79" y="119" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#b03142">+5 V</text>
-<path stroke="#243b4c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M123 235 H810"/>
-<text x="79" y="243" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#b03142">+5 V</text>
-<g transform="translate(268 111) rotate(0)">
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="520" viewBox="0 0 1140 520"><title>P3 complete switch circuit and voltage measurement points</title><rect width="100%" height="100%" rx="14" fill="white"/><rect x="0" y="0" width="1140" height="520" rx="12" fill="#f5f8fa"/>
+<rect x="10" y="10" width="1120" height="500" rx="9" fill="#fff"/>
+<path stroke="#243b4c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M102 57 H872 V311 M872 431 V456 H102"/>
+<text x="63" y="65" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#b03142">+5 V</text>
+<text x="59" y="465" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#132f45">0 V</text>
+<path stroke="#243b4c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M241 57 V223 M241 330 V456"/>
+<circle cx="241" cy="57" r="6" fill="#243b4c"/>
+<circle cx="241" cy="456" r="6" fill="#243b4c"/>
+<g transform="translate(241 137) rotate(90)">
 <rect x="-51" y="-20" width="102" height="40" rx="0" fill="#fff"/>
 <path stroke="#243b4c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-53 0 H-44 L-36 -14 L-22 14 L-8 -14 L6 14 L20 -14 L34 14 L44 0 H53"/>
 </g>
-<text x="269" y="92" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#132f45">1 kΩ</text>
-<circle cx="428" cy="111" r="22" fill="#743e86"/>
-<text x="428" y="119" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#fff">S</text>
-<g transform="translate(605 111) rotate(0)">
+<g transform="translate(241 392) rotate(90)">
 <rect x="-51" y="-20" width="102" height="40" rx="0" fill="#fff"/>
 <path stroke="#243b4c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-53 0 H-44 L-36 -14 L-22 14 L-8 -14 L6 14 L20 -14 L34 14 L44 0 H53"/>
 </g>
-<text x="605" y="84" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#132f45">RB</text>
-<circle cx="810" cy="111" r="22" fill="#195f9f"/>
-<text x="810" y="119" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#fff">B</text>
-<g transform="translate(268 235) rotate(0)">
+<text x="208" y="145" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="end" fill="#132f45">1 kΩ</text>
+<text x="208" y="400" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="end" fill="#132f45">10 kΩ</text>
+<path stroke="#243b4c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M241 223 L335 296 H777"/>
+<circle cx="241" cy="223" r="8" fill="#132f45"/>
+<circle cx="241" cy="223" r="4" fill="#fff"/>
+<circle cx="241" cy="330" r="8" fill="#132f45"/>
+<circle cx="241" cy="330" r="4" fill="#fff"/>
+<circle cx="335" cy="296" r="8" fill="#132f45"/>
+<circle cx="335" cy="296" r="4" fill="#fff"/>
+<text x="208" y="231" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="end" fill="#006e69">ON</text>
+<text x="208" y="337" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="end" fill="#476174">OFF</text>
+<text x="331" y="258" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#743e86">COM</text>
+<g transform="translate(579 296) rotate(0)">
 <rect x="-51" y="-20" width="102" height="40" rx="0" fill="#fff"/>
 <path stroke="#243b4c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-53 0 H-44 L-36 -14 L-22 14 L-8 -14 L6 14 L20 -14 L34 14 L44 0 H53"/>
 </g>
-<text x="268" y="211" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#132f45">470 Ω</text>
-<circle cx="428" cy="235" r="22" fill="#006e69"/>
-<text x="428" y="243" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#fff">A</text>
-<g transform="translate(611 235) rotate(0)">
+<text x="579" y="250" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#132f45">RB</text>
+<circle cx="430" cy="296" r="22" fill="#743e86"/>
+<text x="430" y="304" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#fff">S</text>
+<circle cx="706" cy="296" r="22" fill="#195f9f"/>
+<text x="706" y="304" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#fff">B</text>
+<g transform="translate(872 126) rotate(90)">
+<rect x="-51" y="-20" width="102" height="40" rx="0" fill="#fff"/>
+<path stroke="#243b4c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-53 0 H-44 L-36 -14 L-22 14 L-8 -14 L6 14 L20 -14 L34 14 L44 0 H53"/>
+</g>
+<circle cx="872" cy="204" r="22" fill="#006e69"/>
+<text x="872" y="212" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#fff">A</text>
+<g transform="translate(872 258) rotate(90)">
 <g transform="translate(0 0) rotate(0)">
 <rect x="-24" y="-21" width="48" height="42" rx="0" fill="#fff"/>
 <path stroke="#243b4c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-26 0 H-17 M17 0 H26"/>
@@ -37,9 +51,18 @@
 <path stroke="#b03142" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-7 -26 l16 -16 m-10 1 l10 -1 l-1 10"/>
 <path stroke="#b03142" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M10 -26 l16 -16 m-10 1 l10 -1 l-1 10"/>
 </g>
-<circle cx="810" cy="235" r="22" fill="#aa480c"/>
-<text x="810" y="243" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#fff">C</text>
-<text x="873" y="103" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="25" text-anchor="start" fill="#195f9f">Read VB</text>
-<text x="873" y="136" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="22" text-anchor="start" fill="#476174">for base current</text>
-<text x="873" y="229" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="25" text-anchor="start" fill="#006e69">Read VA</text>
-<text x="873" y="262" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="22" text-anchor="start" fill="#476174">for LED current</text></svg>
+<g transform="translate(839 366) rotate(0)">
+<path stroke="#132f45" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-62 0 H-22 M-22 -37 V37"/>
+<path stroke="#132f45" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-22 -17 L33 -55 V-65 M-22 17 L33 55 V65"/>
+<path stroke="#132f45" stroke-width="2" fill="#132f45" stroke-linecap="round" stroke-linejoin="round" d="M25 49 L4 45 L14 31 Z"/>
+<text x="68" y="9" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="start" fill="#132f45">2N3904</text>
+</g>
+<path stroke="#243b4c" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M777 296 V366"/>
+<circle cx="872" cy="312" r="22" fill="#aa480c"/>
+<text x="872" y="320" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#fff">C</text>
+<circle cx="872" cy="429" r="22" fill="#132f45"/>
+<text x="872" y="437" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#fff">E</text>
+<text x="915" y="135" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="start" fill="#132f45">470 Ω</text>
+<text x="945" y="267" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="start" fill="#b03142">Red LED</text>
+
+<text x="549" y="110" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="26" text-anchor="middle" fill="#132f45">Switch ON</text><text x="549" y="149" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="23" text-anchor="middle" fill="#495f71">RB = 470 kΩ, 10 kΩ or 1 kΩ</text><path d="M324 316 L368 352 H680 M664 341 L680 352 L664 363" stroke="#195f9f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="520" y="390" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#195f9f">Base current</text><path d="M807 90 V252 M796 236 L807 252 L818 236" stroke="#006e69" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="775" y="201" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="end" fill="#006e69">LED current</text><text x="917" y="212" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="start" fill="#006e69">VA</text><text x="917" y="320" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="start" fill="#aa480c">VC</text><text x="706" y="257" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#195f9f">VB</text><text x="515" y="435" font-family="Arial, Liberation Sans, sans-serif" font-weight="600" font-size="21" text-anchor="middle" fill="#495f71">Black lead at 0 V</text><path d="M606 430 H653 V456" stroke="#495f71" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/><circle cx="653" cy="456" r="6" fill="#132f45"/></svg>

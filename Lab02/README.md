@@ -73,15 +73,15 @@ Turn off the **DC power supply output**. Keep the 470 Ω resistor and LED connec
 
 In a low-side switch, the transistor completes the path from the load to 0 V. The switch now controls current into the **base (B)**. LED current flows through the **collector (C)** and leaves through the **emitter (E)**.
 
-![Flat face of the Diotec 2N3904 facing the reader, with leads pointing down in emitter, base, collector order. The capacitor minus stripe marks the negative lead.](assets/polarities.svg)
+![Front and perspective views of the Diotec 2N3904 showing pin 1 (emitter), pin 2 (base), and pin 3 (collector).](assets/polarities.svg)
 
-*Figure 2. Component orientation. Source — Original MECA-213 drawing based on the [Diotec 2N3904 data sheet](https://diotec.com/request/datasheet/2n3904.pdf) and [Panasonic capacitor guidance](https://eu.industrial.panasonic.com/sites/default/pidseu/files/downloads/files/id_almiec_e.pdf).*
+*Figure 2. 2N3904 pinout in front and perspective views. Source — Original MECA-213 drawing based on the [Diotec 2N3904 data sheet](https://diotec.com/request/datasheet/2n3904.pdf).*
 
 ### 2.1 · Transistor connections
 
 With the **DC power supply output off**, disconnect all three switch terminals from the P1 circuit, including the old wire from ON to 0 V. Leave the positive DC power supply terminal connected to the 470 Ω resistor.
 
-1. Hold the illustrated 2N3904 with the flat side facing you and the leads pointing down. From left to right the leads are **E, B, C**. Check with the instructor if your part differs. Insert the leads into three separate breadboard contact groups.
+1. Hold the illustrated 2N3904 with the flat side facing you and the leads pointing down. From left to right the leads are **E, B, C**. Check with the instructor if your part differs.
 2. Connect the LED cathode to **C** and connect **E** to 0 V. The LED anode is still point **A**.
 3. Connect switch **ON** to +5 V through **1 kΩ**. Connect switch **OFF** to 0 V through **10 kΩ**. These two resistors remain in place for the rest of the lab.
 4. Label switch COM as **S**. Connect **S to B** through the second **10 kΩ** resistor. This is the base resistor **RB**. You will change only RB in P3.
@@ -94,27 +94,23 @@ With the **DC power supply output off**, disconnect all three switch terminals f
 
 <!-- page -->
 
-### 2.2 · Breadboard layout and operating check
+### 2.2 · Switching behavior and voltage measurements
 
-Use Figure 4 as a wiring guide. In each numbered column, **a–e** form one group and **f–j** another. If your switch pins do not fit, use three separate jumpers to the indicated groups. Never force the pins.
+![Optional breadboard layout for the transistor switch and the delay circuit.](assets/breadboard.svg)
 
-![Breadboard viewed from above with the transistor flat face toward the upper positive rail. The switch COM is b11. The purple extension and the capacitor at the right are added only in P4.](assets/breadboard.svg)
+*Figure 4. Optional layout reference. The capacitor is used only in P4. Source — Original MECA-213 drawing.*
 
-*Figure 4. Source — Original MECA-213 layout. Leave out the purple jumper, capacitor, and far-right blue jumper until P4.*
+Set the digital multimeter to **DC volts** and keep the black lead at **0 V**. Use Figure 3 to locate the three points below. Since the emitter is at 0 V, the collector voltage **VC** is also the collector-to-emitter voltage **VCE**.
 
-| Connection | Example holes or terminals |
-| --- | --- |
-| +5 V rail | Jumpers to j3 and b5 |
-| LED branch | 470 Ω from g3 to g8. LED anode at j8 and cathode at j10 |
-| 2N3904 | C at h10, B at h11, E at h12. Flat face toward the + rail |
-| Switch | ON at b10, COM at b11, OFF at b12. Verify with continuity first |
-| Switch resistors | 1 kΩ from a5 to a10. 10 kΩ from a12 to a18 |
-| RB | 10 kΩ from c11 to g11 across the center gap |
-| 0 V return | Jumper from f12 to d18 and another from b18 to the 0 V rail |
+| Reading | Red lead | Circuit location |
+| --- | --- | --- |
+| VB | B · Base | Junction of RB and the transistor base |
+| VC | C · Collector | Junction of the LED cathode and the collector |
+| VA | A · LED anode | Junction of the 470 Ω resistor and the LED anode |
 
-1. Set the switch to OFF. Confirm that the + and − rails go to +5 V and 0 V. Enable the **DC power supply output**. Keep the black digital multimeter lead at 0 V. With the red lead at B, read **VB**. Observe the LED.
-2. Move the switch to ON. Measure **VB**, **VC**, and **VA** relative to 0 V by touching the red lead to B, C, and A in turn. Use free holes in the same contact groups, such as f11, f10, and i8. Because the emitter is at 0 V, **VC = VCE**.
-3. Move the switch to OFF and turn off the **DC power supply output**. Check that the LED goes dark.
+1. Set the switch to **OFF**. Enable the **DC power supply output**. Measure **VB** and observe the LED.
+2. Move the switch to **ON**. Observe the LED and measure **VB**, **VC**, and **VA** in turn.
+3. Move the switch back to **OFF**. Check that the LED goes dark, then turn off the **DC power supply output**.
 
 ✏️ **R3 · Switching behavior.** Record the LED state and VB in both positions. Enter the three ON voltages in the 10 kΩ row of R4. Which position puts the transistor in cutoff? What does the measured ON value of VCE tell you about the voltage lost in the switch?
 
@@ -122,27 +118,27 @@ Use Figure 4 as a wiring guide. In each numbered column, **a–e** form one grou
 
 ## P3 · Base Current and Saturation
 
-A transistor can be conducting without being fully on. In the **forward-active region**, more base current generally produces more collector current. In **saturation**, the collector voltage is low and the external LED circuit limits how much additional current can flow.
+In the **forward-active region**, increasing the base current increases the collector current. In **saturation**, the collector voltage is low and the LED circuit limits the collector current.
 
 ### 3.1 · Base resistance test
 
-1. Start with the switch OFF and the **DC power supply output off**. Locate RB between S and B. Replace it with **470 kΩ**. Keep the 470 Ω LED resistor and both switch resistors unchanged.
-2. Enable the DC power supply output, move the switch to ON, and measure **VB, VC, and VA** as in P2. Observe the LED brightness.
-3. Move the switch to OFF and turn off the DC power supply output. Replace RB with the spare **1 kΩ** resistor. Repeat the ON measurements.
-4. Move the switch to OFF and turn off the DC power supply output. **Restore RB to 10 kΩ** for the delay circuit.
+1. With the switch OFF and the **DC power supply output off**, replace only RB (between S and B) with **470 kΩ**.
+2. Enable the DC power supply output. Switch ON, observe the LED brightness, and measure **VB, VC, and VA**.
+3. Switch OFF and turn off the DC power supply output. Replace RB with **1 kΩ** and repeat step 2.
+4. Switch OFF and turn off the DC power supply output. **Restore RB to 10 kΩ** for P4.
 
 ### 3.2 · Current calculations
 
-![In the ON position, the 1 kilohm resistor and RB are in series from 5 volts to the base. The 470 ohm resistor runs from 5 volts to the LED anode A.](assets/current-paths.svg)
+![Complete 2N3904 switch circuit. With the switch ON, base current flows through the 1 kΩ resistor, COM and RB. LED current flows through the 470 Ω resistor, LED and transistor. Measure VA, VB and VC relative to 0 V.](assets/current-paths.svg)
 
-*Figure 5. The two current paths with the switch ON and no capacitor. Source — Original MECA-213 drawing.*
+*Figure 5. Complete circuit with the switch ON. Arrows show the base and LED currents. Source — Original MECA-213 drawing.*
 
-The ON contact places the 1 kΩ resistor in series with RB. The OFF contact is open, so its 10 kΩ resistor carries no current. The voltage across the LED resistor is **5.00 V − VA**.
+With the switch ON, the 1 kΩ resistor and RB are in series. The OFF contact is open. The voltage across the 470 Ω resistor is **5.00 V − VA**.
 
 - **Base current in mA** = (5.00 − VB) / (1.00 + RB), with VB in volts and RB in kΩ.
 - **LED current in mA** = (5.00 − VA) / 0.470, with VA in volts.
 
-✏️ **R4 · Base drive.** Complete the table using your P2 and P3 readings. Show one sample calculation for each current. Use at least three decimal places for base current in mA so that a small current remains visible.
+✏️ **R4 · Base drive.** Use your P2 and P3 readings to complete the table. Show one calculation for each current. Report base current in mA to at least three decimal places.
 
 | RB (kΩ) | VB (V) | VC (V) | VA (V) | Base current (mA) | LED current (mA) |
 | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -152,7 +148,7 @@ The ON contact places the 1 kΩ resistor in series with RB. The OFF contact is o
 
 ✏️ **R5 · Evidence of saturation.** Use VB and VC to classify each ON case as forward-active or saturated. From 10 kΩ to 1 kΩ, did the LED current increase in proportion to the base current? Use your data to select RB for a bright LED with low base current.
 
-**Interpretation tip.** When the NPN transistor conducts, VC below VB indicates saturation. VC above VB indicates forward-active operation. If the readings are too close to distinguish, say so.
+**Interpretation tip.** For a conducting 2N3904, VC below VB indicates saturation and VC above VB indicates forward-active operation. Note any cases too close to distinguish.
 
 <!-- page -->
 
@@ -166,10 +162,10 @@ With the switch ON, the capacitor charges through the 1 kΩ resistor. In the OFF
 
 ![P2 circuit with a polarized capacitor from S to zero volts. The positive lead connects to switch COM at S and the negative stripe faces the zero volt return.](assets/delay-circuit.svg)
 
-*Figure 6. Add one capacitor between S and 0 V. Source — Original MECA-213 drawing.*
+*Figure 6. Capacitor polarity at S and 0 V. Source — Original MECA-213 drawing. See [Panasonic capacitor guidance](https://eu.industrial.panasonic.com/sites/default/pidseu/files/downloads/files/id_almiec_e.pdf).*
 
 1. Turn off the **DC power supply output**. Set the switch to OFF. Verify that RB is **10 kΩ** and that the two switch resistors are still in place.
-2. Install the **470 µF** capacitor. Connect its positive lead to **S** and its negative lead to **0 V**. In Figure 4, the purple jumper connects a11 to c20. The capacitor goes from d20 (+) to d22 (−), with b22 connected to the 0 V rail.
+2. Install the **470 µF** capacitor. Connect its positive lead to **S** and its negative lead to **0 V**.
 3. Set the digital multimeter to **DC volts**. Put the black lead at 0 V and the red lead at **A**, the junction of the 470 Ω resistor and the LED anode. Keep the leads there during each timing run.
 4. Enable the DC power supply output at **5.00 V**. Move the switch to ON. Check that the LED lights and VA settles below 3.50 V. Move the switch to OFF and watch how VA changes as the LED fades.
 
@@ -212,7 +208,7 @@ The LED can remain faintly visible for a long time. Use the same electrical thre
 
 ### The LED stays dark in P1
 
-Turn off the DC power supply output. Check the LED orientation and verify that its leads occupy separate breadboard groups. Confirm that the series resistor is **470 Ω**. A 470 kΩ resistor in the same position can make the LED appear dark.
+Turn off the DC power supply output. Verify that the LED anode connects to the **470 Ω** resistor and the cathode connects to switch COM. A 470 kΩ resistor in the same position can make the LED appear dark.
 
 ### The switch operates in the opposite direction
 
@@ -220,7 +216,7 @@ The position of the lever does not always identify the connected terminal. Turn 
 
 ### The LED worked in P1 but stays dark in P2
 
-Check VB with the switch ON. If it is near zero, trace the path through the 1 kΩ resistor, switch COM, and RB. Turn off the DC power supply output before correcting any wiring. Verify the transistor orientation and confirm that all three leads occupy separate groups.
+Check VB with the switch ON. If it is near zero, trace the path through the 1 kΩ resistor, switch COM, and RB. Turn off the DC power supply output before correcting any wiring. Use Figure 2 to check the transistor orientation. Confirm that the emitter goes to 0 V and the collector goes to the LED cathode.
 
 ### Two base resistors give almost the same brightness
 
