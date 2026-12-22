@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1130" height="339" viewBox="0 0 1130 339"><title>timing</title><rect width="100%" height="100%" rx="14" fill="white"/><rect x="0" y="0" width="1130" height="339" rx="12" fill="#f5f8fa"/>
+<rect x="10" y="10" width="1110" height="319" rx="9" fill="#fff"/>
+<path stroke="#6a8294" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M115 48 V276 H715"/>
+<text x="95" y="68" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="21" text-anchor="end" fill="#476174">5.0</text>
+<path stroke="#6a8294" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M110 60 H120"/>
+<text x="95" y="159" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="21" text-anchor="end" fill="#476174">3.5</text>
+<path stroke="#6a8294" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M110 151 H120"/>
+<text x="95" y="284" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="21" text-anchor="end" fill="#476174">0</text>
+<path stroke="#6a8294" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M110 276 H120"/>
+<text x="105" y="37" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#132f45">VA (V)</text>
+<text x="666" y="314" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="22" text-anchor="middle" fill="#476174">Time</text>
+<path stroke="#476174" stroke-width="2.5" stroke-dasharray="8 7" d="M115 151 H738 M240 77 V276 M497 151 V276"/>
+<path stroke="#006e69" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M117 214 L323 214 C413 214 452 198 497 151 S567 60 688 60"/>
+<circle cx="497" cy="151" r="8" fill="#aa480c"/>
+<circle cx="240" cy="214" r="6" fill="#006e69"/>
+<path stroke="#195f9f" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M240 245 H497 M254 237 L240 245 L254 253 M483 237 L497 245 L483 253"/>
+<text x="370" y="308" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#195f9f">Measured delay</text>
+<text x="240" y="60" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#743e86">Switch to OFF</text>
+<text x="507" y="128" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="end" fill="#aa480c">Stop</text>
+<path stroke="#e3eef3" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M754 47 V294"/>
+<text x="790" y="82" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="start" fill="#743e86">Start the stopwatch</text>
+<text x="790" y="117" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="22" text-anchor="start" fill="#132f45">as the switch moves to OFF.</text>
+<text x="790" y="189" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="start" fill="#aa480c">Stop the stopwatch</text>
+<text x="790" y="224" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="22" text-anchor="start" fill="#132f45">at the first reading of</text>
+<text x="790" y="258" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="22" text-anchor="start" fill="#132f45">3.50 V or higher at A.</text></svg>

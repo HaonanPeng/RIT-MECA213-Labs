@@ -1,0 +1,488 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1250" height="699" viewBox="0 0 1250 699"><title>breadboard</title><rect width="100%" height="100%" rx="14" fill="white"/><rect x="0" y="0" width="1250" height="699" rx="12" fill="#f5f8fa"/>
+<rect x="10" y="10" width="1230" height="679" rx="9" fill="#fff"/>
+<text x="42" y="70" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#b03142">+</text>
+<text x="98" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">1</text>
+<text x="98" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">1</text>
+<circle cx="98" cy="63" r="5" fill="#788e99"/>
+<text x="146" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">2</text>
+<text x="146" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">2</text>
+<circle cx="146" cy="63" r="5" fill="#788e99"/>
+<text x="194" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">3</text>
+<text x="194" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">3</text>
+<circle cx="194" cy="63" r="5" fill="#788e99"/>
+<text x="242" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">4</text>
+<text x="242" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">4</text>
+<circle cx="242" cy="63" r="5" fill="#788e99"/>
+<text x="290" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">5</text>
+<text x="290" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">5</text>
+<circle cx="290" cy="63" r="5" fill="#788e99"/>
+<text x="338" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">6</text>
+<text x="338" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">6</text>
+<circle cx="338" cy="63" r="5" fill="#788e99"/>
+<text x="386" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">7</text>
+<text x="386" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">7</text>
+<circle cx="386" cy="63" r="5" fill="#788e99"/>
+<text x="434" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">8</text>
+<text x="434" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">8</text>
+<circle cx="434" cy="63" r="5" fill="#788e99"/>
+<text x="482" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">9</text>
+<text x="482" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">9</text>
+<circle cx="482" cy="63" r="5" fill="#788e99"/>
+<text x="530" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">10</text>
+<text x="530" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">10</text>
+<circle cx="530" cy="63" r="5" fill="#788e99"/>
+<text x="578" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">11</text>
+<text x="578" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">11</text>
+<circle cx="578" cy="63" r="5" fill="#788e99"/>
+<text x="626" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">12</text>
+<text x="626" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">12</text>
+<circle cx="626" cy="63" r="5" fill="#788e99"/>
+<text x="674" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">13</text>
+<text x="674" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">13</text>
+<circle cx="674" cy="63" r="5" fill="#788e99"/>
+<text x="722" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">14</text>
+<text x="722" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">14</text>
+<circle cx="722" cy="63" r="5" fill="#788e99"/>
+<text x="770" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">15</text>
+<text x="770" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">15</text>
+<circle cx="770" cy="63" r="5" fill="#788e99"/>
+<text x="818" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">16</text>
+<text x="818" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">16</text>
+<circle cx="818" cy="63" r="5" fill="#788e99"/>
+<text x="866" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">17</text>
+<text x="866" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">17</text>
+<circle cx="866" cy="63" r="5" fill="#788e99"/>
+<text x="914" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">18</text>
+<text x="914" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">18</text>
+<circle cx="914" cy="63" r="5" fill="#788e99"/>
+<text x="962" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">19</text>
+<text x="962" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">19</text>
+<circle cx="962" cy="63" r="5" fill="#788e99"/>
+<text x="1010" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">20</text>
+<text x="1010" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">20</text>
+<circle cx="1010" cy="63" r="5" fill="#788e99"/>
+<text x="1058" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">21</text>
+<text x="1058" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">21</text>
+<circle cx="1058" cy="63" r="5" fill="#788e99"/>
+<text x="1106" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">22</text>
+<text x="1106" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">22</text>
+<circle cx="1106" cy="63" r="5" fill="#788e99"/>
+<text x="1154" y="115" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">23</text>
+<text x="1154" y="568" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="19" text-anchor="middle" fill="#476174">23</text>
+<circle cx="1154" cy="63" r="5" fill="#788e99"/>
+<text x="42" y="158" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#476174">j</text>
+<rect x="85" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="98" cy="151" r="5" fill="#788e99"/>
+<rect x="133" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="146" cy="151" r="5" fill="#788e99"/>
+<rect x="181" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="194" cy="151" r="5" fill="#788e99"/>
+<rect x="229" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="242" cy="151" r="5" fill="#788e99"/>
+<rect x="277" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="290" cy="151" r="5" fill="#788e99"/>
+<rect x="325" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="338" cy="151" r="5" fill="#788e99"/>
+<rect x="373" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="386" cy="151" r="5" fill="#788e99"/>
+<rect x="421" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="434" cy="151" r="5" fill="#788e99"/>
+<rect x="469" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="482" cy="151" r="5" fill="#788e99"/>
+<rect x="517" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="530" cy="151" r="5" fill="#788e99"/>
+<rect x="565" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="578" cy="151" r="5" fill="#788e99"/>
+<rect x="613" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="626" cy="151" r="5" fill="#788e99"/>
+<rect x="661" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="674" cy="151" r="5" fill="#788e99"/>
+<rect x="709" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="722" cy="151" r="5" fill="#788e99"/>
+<rect x="757" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="770" cy="151" r="5" fill="#788e99"/>
+<rect x="805" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="818" cy="151" r="5" fill="#788e99"/>
+<rect x="853" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="866" cy="151" r="5" fill="#788e99"/>
+<rect x="901" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="914" cy="151" r="5" fill="#788e99"/>
+<rect x="949" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="962" cy="151" r="5" fill="#788e99"/>
+<rect x="997" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="1010" cy="151" r="5" fill="#788e99"/>
+<rect x="1045" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="1058" cy="151" r="5" fill="#788e99"/>
+<rect x="1093" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="1106" cy="151" r="5" fill="#788e99"/>
+<rect x="1141" y="138" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="1154" cy="151" r="5" fill="#788e99"/>
+<text x="42" y="192" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#476174">i</text>
+<circle cx="98" cy="185" r="5" fill="#788e99"/>
+<circle cx="146" cy="185" r="5" fill="#788e99"/>
+<circle cx="194" cy="185" r="5" fill="#788e99"/>
+<circle cx="242" cy="185" r="5" fill="#788e99"/>
+<circle cx="290" cy="185" r="5" fill="#788e99"/>
+<circle cx="338" cy="185" r="5" fill="#788e99"/>
+<circle cx="386" cy="185" r="5" fill="#788e99"/>
+<circle cx="434" cy="185" r="5" fill="#788e99"/>
+<circle cx="482" cy="185" r="5" fill="#788e99"/>
+<circle cx="530" cy="185" r="5" fill="#788e99"/>
+<circle cx="578" cy="185" r="5" fill="#788e99"/>
+<circle cx="626" cy="185" r="5" fill="#788e99"/>
+<circle cx="674" cy="185" r="5" fill="#788e99"/>
+<circle cx="722" cy="185" r="5" fill="#788e99"/>
+<circle cx="770" cy="185" r="5" fill="#788e99"/>
+<circle cx="818" cy="185" r="5" fill="#788e99"/>
+<circle cx="866" cy="185" r="5" fill="#788e99"/>
+<circle cx="914" cy="185" r="5" fill="#788e99"/>
+<circle cx="962" cy="185" r="5" fill="#788e99"/>
+<circle cx="1010" cy="185" r="5" fill="#788e99"/>
+<circle cx="1058" cy="185" r="5" fill="#788e99"/>
+<circle cx="1106" cy="185" r="5" fill="#788e99"/>
+<circle cx="1154" cy="185" r="5" fill="#788e99"/>
+<text x="42" y="226" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#476174">h</text>
+<circle cx="98" cy="219" r="5" fill="#788e99"/>
+<circle cx="146" cy="219" r="5" fill="#788e99"/>
+<circle cx="194" cy="219" r="5" fill="#788e99"/>
+<circle cx="242" cy="219" r="5" fill="#788e99"/>
+<circle cx="290" cy="219" r="5" fill="#788e99"/>
+<circle cx="338" cy="219" r="5" fill="#788e99"/>
+<circle cx="386" cy="219" r="5" fill="#788e99"/>
+<circle cx="434" cy="219" r="5" fill="#788e99"/>
+<circle cx="482" cy="219" r="5" fill="#788e99"/>
+<circle cx="530" cy="219" r="5" fill="#788e99"/>
+<circle cx="578" cy="219" r="5" fill="#788e99"/>
+<circle cx="626" cy="219" r="5" fill="#788e99"/>
+<circle cx="674" cy="219" r="5" fill="#788e99"/>
+<circle cx="722" cy="219" r="5" fill="#788e99"/>
+<circle cx="770" cy="219" r="5" fill="#788e99"/>
+<circle cx="818" cy="219" r="5" fill="#788e99"/>
+<circle cx="866" cy="219" r="5" fill="#788e99"/>
+<circle cx="914" cy="219" r="5" fill="#788e99"/>
+<circle cx="962" cy="219" r="5" fill="#788e99"/>
+<circle cx="1010" cy="219" r="5" fill="#788e99"/>
+<circle cx="1058" cy="219" r="5" fill="#788e99"/>
+<circle cx="1106" cy="219" r="5" fill="#788e99"/>
+<circle cx="1154" cy="219" r="5" fill="#788e99"/>
+<text x="42" y="260" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#476174">g</text>
+<circle cx="98" cy="253" r="5" fill="#788e99"/>
+<circle cx="146" cy="253" r="5" fill="#788e99"/>
+<circle cx="194" cy="253" r="5" fill="#788e99"/>
+<circle cx="242" cy="253" r="5" fill="#788e99"/>
+<circle cx="290" cy="253" r="5" fill="#788e99"/>
+<circle cx="338" cy="253" r="5" fill="#788e99"/>
+<circle cx="386" cy="253" r="5" fill="#788e99"/>
+<circle cx="434" cy="253" r="5" fill="#788e99"/>
+<circle cx="482" cy="253" r="5" fill="#788e99"/>
+<circle cx="530" cy="253" r="5" fill="#788e99"/>
+<circle cx="578" cy="253" r="5" fill="#788e99"/>
+<circle cx="626" cy="253" r="5" fill="#788e99"/>
+<circle cx="674" cy="253" r="5" fill="#788e99"/>
+<circle cx="722" cy="253" r="5" fill="#788e99"/>
+<circle cx="770" cy="253" r="5" fill="#788e99"/>
+<circle cx="818" cy="253" r="5" fill="#788e99"/>
+<circle cx="866" cy="253" r="5" fill="#788e99"/>
+<circle cx="914" cy="253" r="5" fill="#788e99"/>
+<circle cx="962" cy="253" r="5" fill="#788e99"/>
+<circle cx="1010" cy="253" r="5" fill="#788e99"/>
+<circle cx="1058" cy="253" r="5" fill="#788e99"/>
+<circle cx="1106" cy="253" r="5" fill="#788e99"/>
+<circle cx="1154" cy="253" r="5" fill="#788e99"/>
+<text x="42" y="294" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#476174">f</text>
+<circle cx="98" cy="287" r="5" fill="#788e99"/>
+<circle cx="146" cy="287" r="5" fill="#788e99"/>
+<circle cx="194" cy="287" r="5" fill="#788e99"/>
+<circle cx="242" cy="287" r="5" fill="#788e99"/>
+<circle cx="290" cy="287" r="5" fill="#788e99"/>
+<circle cx="338" cy="287" r="5" fill="#788e99"/>
+<circle cx="386" cy="287" r="5" fill="#788e99"/>
+<circle cx="434" cy="287" r="5" fill="#788e99"/>
+<circle cx="482" cy="287" r="5" fill="#788e99"/>
+<circle cx="530" cy="287" r="5" fill="#788e99"/>
+<circle cx="578" cy="287" r="5" fill="#788e99"/>
+<circle cx="626" cy="287" r="5" fill="#788e99"/>
+<circle cx="674" cy="287" r="5" fill="#788e99"/>
+<circle cx="722" cy="287" r="5" fill="#788e99"/>
+<circle cx="770" cy="287" r="5" fill="#788e99"/>
+<circle cx="818" cy="287" r="5" fill="#788e99"/>
+<circle cx="866" cy="287" r="5" fill="#788e99"/>
+<circle cx="914" cy="287" r="5" fill="#788e99"/>
+<circle cx="962" cy="287" r="5" fill="#788e99"/>
+<circle cx="1010" cy="287" r="5" fill="#788e99"/>
+<circle cx="1058" cy="287" r="5" fill="#788e99"/>
+<circle cx="1106" cy="287" r="5" fill="#788e99"/>
+<circle cx="1154" cy="287" r="5" fill="#788e99"/>
+<text x="42" y="392" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#476174">e</text>
+<rect x="85" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="98" cy="385" r="5" fill="#788e99"/>
+<rect x="133" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="146" cy="385" r="5" fill="#788e99"/>
+<rect x="181" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="194" cy="385" r="5" fill="#788e99"/>
+<rect x="229" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="242" cy="385" r="5" fill="#788e99"/>
+<rect x="277" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="290" cy="385" r="5" fill="#788e99"/>
+<rect x="325" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="338" cy="385" r="5" fill="#788e99"/>
+<rect x="373" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="386" cy="385" r="5" fill="#788e99"/>
+<rect x="421" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="434" cy="385" r="5" fill="#788e99"/>
+<rect x="469" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="482" cy="385" r="5" fill="#788e99"/>
+<rect x="517" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="530" cy="385" r="5" fill="#788e99"/>
+<rect x="565" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="578" cy="385" r="5" fill="#788e99"/>
+<rect x="613" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="626" cy="385" r="5" fill="#788e99"/>
+<rect x="661" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="674" cy="385" r="5" fill="#788e99"/>
+<rect x="709" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="722" cy="385" r="5" fill="#788e99"/>
+<rect x="757" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="770" cy="385" r="5" fill="#788e99"/>
+<rect x="805" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="818" cy="385" r="5" fill="#788e99"/>
+<rect x="853" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="866" cy="385" r="5" fill="#788e99"/>
+<rect x="901" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="914" cy="385" r="5" fill="#788e99"/>
+<rect x="949" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="962" cy="385" r="5" fill="#788e99"/>
+<rect x="997" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="1010" cy="385" r="5" fill="#788e99"/>
+<rect x="1045" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="1058" cy="385" r="5" fill="#788e99"/>
+<rect x="1093" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="1106" cy="385" r="5" fill="#788e99"/>
+<rect x="1141" y="372" width="26" height="162" rx="6" fill="#eef3f5"/>
+<circle cx="1154" cy="385" r="5" fill="#788e99"/>
+<text x="42" y="426" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#476174">d</text>
+<circle cx="98" cy="419" r="5" fill="#788e99"/>
+<circle cx="146" cy="419" r="5" fill="#788e99"/>
+<circle cx="194" cy="419" r="5" fill="#788e99"/>
+<circle cx="242" cy="419" r="5" fill="#788e99"/>
+<circle cx="290" cy="419" r="5" fill="#788e99"/>
+<circle cx="338" cy="419" r="5" fill="#788e99"/>
+<circle cx="386" cy="419" r="5" fill="#788e99"/>
+<circle cx="434" cy="419" r="5" fill="#788e99"/>
+<circle cx="482" cy="419" r="5" fill="#788e99"/>
+<circle cx="530" cy="419" r="5" fill="#788e99"/>
+<circle cx="578" cy="419" r="5" fill="#788e99"/>
+<circle cx="626" cy="419" r="5" fill="#788e99"/>
+<circle cx="674" cy="419" r="5" fill="#788e99"/>
+<circle cx="722" cy="419" r="5" fill="#788e99"/>
+<circle cx="770" cy="419" r="5" fill="#788e99"/>
+<circle cx="818" cy="419" r="5" fill="#788e99"/>
+<circle cx="866" cy="419" r="5" fill="#788e99"/>
+<circle cx="914" cy="419" r="5" fill="#788e99"/>
+<circle cx="962" cy="419" r="5" fill="#788e99"/>
+<circle cx="1010" cy="419" r="5" fill="#788e99"/>
+<circle cx="1058" cy="419" r="5" fill="#788e99"/>
+<circle cx="1106" cy="419" r="5" fill="#788e99"/>
+<circle cx="1154" cy="419" r="5" fill="#788e99"/>
+<text x="42" y="460" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#476174">c</text>
+<circle cx="98" cy="453" r="5" fill="#788e99"/>
+<circle cx="146" cy="453" r="5" fill="#788e99"/>
+<circle cx="194" cy="453" r="5" fill="#788e99"/>
+<circle cx="242" cy="453" r="5" fill="#788e99"/>
+<circle cx="290" cy="453" r="5" fill="#788e99"/>
+<circle cx="338" cy="453" r="5" fill="#788e99"/>
+<circle cx="386" cy="453" r="5" fill="#788e99"/>
+<circle cx="434" cy="453" r="5" fill="#788e99"/>
+<circle cx="482" cy="453" r="5" fill="#788e99"/>
+<circle cx="530" cy="453" r="5" fill="#788e99"/>
+<circle cx="578" cy="453" r="5" fill="#788e99"/>
+<circle cx="626" cy="453" r="5" fill="#788e99"/>
+<circle cx="674" cy="453" r="5" fill="#788e99"/>
+<circle cx="722" cy="453" r="5" fill="#788e99"/>
+<circle cx="770" cy="453" r="5" fill="#788e99"/>
+<circle cx="818" cy="453" r="5" fill="#788e99"/>
+<circle cx="866" cy="453" r="5" fill="#788e99"/>
+<circle cx="914" cy="453" r="5" fill="#788e99"/>
+<circle cx="962" cy="453" r="5" fill="#788e99"/>
+<circle cx="1010" cy="453" r="5" fill="#788e99"/>
+<circle cx="1058" cy="453" r="5" fill="#788e99"/>
+<circle cx="1106" cy="453" r="5" fill="#788e99"/>
+<circle cx="1154" cy="453" r="5" fill="#788e99"/>
+<text x="42" y="494" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#476174">b</text>
+<circle cx="98" cy="487" r="5" fill="#788e99"/>
+<circle cx="146" cy="487" r="5" fill="#788e99"/>
+<circle cx="194" cy="487" r="5" fill="#788e99"/>
+<circle cx="242" cy="487" r="5" fill="#788e99"/>
+<circle cx="290" cy="487" r="5" fill="#788e99"/>
+<circle cx="338" cy="487" r="5" fill="#788e99"/>
+<circle cx="386" cy="487" r="5" fill="#788e99"/>
+<circle cx="434" cy="487" r="5" fill="#788e99"/>
+<circle cx="482" cy="487" r="5" fill="#788e99"/>
+<circle cx="530" cy="487" r="5" fill="#788e99"/>
+<circle cx="578" cy="487" r="5" fill="#788e99"/>
+<circle cx="626" cy="487" r="5" fill="#788e99"/>
+<circle cx="674" cy="487" r="5" fill="#788e99"/>
+<circle cx="722" cy="487" r="5" fill="#788e99"/>
+<circle cx="770" cy="487" r="5" fill="#788e99"/>
+<circle cx="818" cy="487" r="5" fill="#788e99"/>
+<circle cx="866" cy="487" r="5" fill="#788e99"/>
+<circle cx="914" cy="487" r="5" fill="#788e99"/>
+<circle cx="962" cy="487" r="5" fill="#788e99"/>
+<circle cx="1010" cy="487" r="5" fill="#788e99"/>
+<circle cx="1058" cy="487" r="5" fill="#788e99"/>
+<circle cx="1106" cy="487" r="5" fill="#788e99"/>
+<circle cx="1154" cy="487" r="5" fill="#788e99"/>
+<text x="42" y="528" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#476174">a</text>
+<circle cx="98" cy="521" r="5" fill="#788e99"/>
+<circle cx="146" cy="521" r="5" fill="#788e99"/>
+<circle cx="194" cy="521" r="5" fill="#788e99"/>
+<circle cx="242" cy="521" r="5" fill="#788e99"/>
+<circle cx="290" cy="521" r="5" fill="#788e99"/>
+<circle cx="338" cy="521" r="5" fill="#788e99"/>
+<circle cx="386" cy="521" r="5" fill="#788e99"/>
+<circle cx="434" cy="521" r="5" fill="#788e99"/>
+<circle cx="482" cy="521" r="5" fill="#788e99"/>
+<circle cx="530" cy="521" r="5" fill="#788e99"/>
+<circle cx="578" cy="521" r="5" fill="#788e99"/>
+<circle cx="626" cy="521" r="5" fill="#788e99"/>
+<circle cx="674" cy="521" r="5" fill="#788e99"/>
+<circle cx="722" cy="521" r="5" fill="#788e99"/>
+<circle cx="770" cy="521" r="5" fill="#788e99"/>
+<circle cx="818" cy="521" r="5" fill="#788e99"/>
+<circle cx="866" cy="521" r="5" fill="#788e99"/>
+<circle cx="914" cy="521" r="5" fill="#788e99"/>
+<circle cx="962" cy="521" r="5" fill="#788e99"/>
+<circle cx="1010" cy="521" r="5" fill="#788e99"/>
+<circle cx="1058" cy="521" r="5" fill="#788e99"/>
+<circle cx="1106" cy="521" r="5" fill="#788e99"/>
+<circle cx="1154" cy="521" r="5" fill="#788e99"/>
+<text x="42" y="625" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#476174">−</text>
+<circle cx="98" cy="618" r="5" fill="#788e99"/>
+<circle cx="146" cy="618" r="5" fill="#788e99"/>
+<circle cx="194" cy="618" r="5" fill="#788e99"/>
+<circle cx="242" cy="618" r="5" fill="#788e99"/>
+<circle cx="290" cy="618" r="5" fill="#788e99"/>
+<circle cx="338" cy="618" r="5" fill="#788e99"/>
+<circle cx="386" cy="618" r="5" fill="#788e99"/>
+<circle cx="434" cy="618" r="5" fill="#788e99"/>
+<circle cx="482" cy="618" r="5" fill="#788e99"/>
+<circle cx="530" cy="618" r="5" fill="#788e99"/>
+<circle cx="578" cy="618" r="5" fill="#788e99"/>
+<circle cx="626" cy="618" r="5" fill="#788e99"/>
+<circle cx="674" cy="618" r="5" fill="#788e99"/>
+<circle cx="722" cy="618" r="5" fill="#788e99"/>
+<circle cx="770" cy="618" r="5" fill="#788e99"/>
+<circle cx="818" cy="618" r="5" fill="#788e99"/>
+<circle cx="866" cy="618" r="5" fill="#788e99"/>
+<circle cx="914" cy="618" r="5" fill="#788e99"/>
+<circle cx="962" cy="618" r="5" fill="#788e99"/>
+<circle cx="1010" cy="618" r="5" fill="#788e99"/>
+<circle cx="1058" cy="618" r="5" fill="#788e99"/>
+<circle cx="1106" cy="618" r="5" fill="#788e99"/>
+<circle cx="1154" cy="618" r="5" fill="#788e99"/>
+<path stroke="#b03142" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M85 42 H1170"/>
+<path stroke="#195f9f" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M85 639 H1170"/>
+<rect x="74" y="310" width="1105" height="52" rx="8" fill="#e6eef3"/>
+<text x="145" y="344" font-family="Arial, Liberation Sans, sans-serif" font-weight="600" font-size="22" text-anchor="start" fill="#476174">Center gap</text>
+<path stroke="#b03142" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M194 151 L194 63"/>
+<circle cx="194" cy="151" r="7" fill="#b03142"/>
+<circle cx="194" cy="63" r="7" fill="#b03142"/>
+<path stroke="#b03142" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M290 487 H98 V145 H76 V77 L98 63"/>
+<circle cx="290" cy="487" r="7" fill="#b03142"/>
+<circle cx="98" cy="63" r="7" fill="#b03142"/>
+<path stroke="#195f9f" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M626 287 V337 H914 V419"/>
+<circle cx="626" cy="287" r="7" fill="#195f9f"/>
+<circle cx="914" cy="419" r="7" fill="#195f9f"/>
+<path stroke="#195f9f" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M914 487 L914 618"/>
+<circle cx="914" cy="487" r="7" fill="#195f9f"/>
+<circle cx="914" cy="618" r="7" fill="#195f9f"/>
+<g transform="translate(314 253) rotate(0)">
+<path stroke="#6a8294" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-120 0 H120"/>
+<rect x="-60" y="-13" width="120" height="26" rx="8" fill="#f0d0a1"/>
+<rect x="-40" y="-13" width="9" height="26" rx="0" fill="#f2c421"/>
+<rect x="-20" y="-13" width="9" height="26" rx="0" fill="#783786"/>
+<rect x="0" y="-13" width="9" height="26" rx="0" fill="#803523"/>
+<rect x="33" y="-13" width="9" height="26" rx="0" fill="#af873d"/>
+</g>
+<g transform="translate(410 521) rotate(0)">
+<path stroke="#6a8294" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-120 0 H120"/>
+<rect x="-60" y="-13" width="120" height="26" rx="8" fill="#f0d0a1"/>
+<rect x="-40" y="-13" width="9" height="26" rx="0" fill="#803523"/>
+<rect x="-20" y="-13" width="9" height="26" rx="0" fill="#23384b"/>
+<rect x="0" y="-13" width="9" height="26" rx="0" fill="#b03142"/>
+<rect x="33" y="-13" width="9" height="26" rx="0" fill="#af873d"/>
+</g>
+<g transform="translate(770 521) rotate(0)">
+<path stroke="#6a8294" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-144 0 H144"/>
+<rect x="-60" y="-13" width="120" height="26" rx="8" fill="#f0d0a1"/>
+<rect x="-40" y="-13" width="9" height="26" rx="0" fill="#803523"/>
+<rect x="-20" y="-13" width="9" height="26" rx="0" fill="#23384b"/>
+<rect x="0" y="-13" width="9" height="26" rx="0" fill="#db6700"/>
+<rect x="33" y="-13" width="9" height="26" rx="0" fill="#af873d"/>
+</g>
+<g transform="translate(578 353) rotate(90)">
+<path stroke="#6a8294" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-100 0 H100"/>
+<rect x="-60" y="-13" width="120" height="26" rx="8" fill="#f0d0a1"/>
+<rect x="-40" y="-13" width="9" height="26" rx="0" fill="#803523"/>
+<rect x="-20" y="-13" width="9" height="26" rx="0" fill="#23384b"/>
+<rect x="0" y="-13" width="9" height="26" rx="0" fill="#db6700"/>
+<rect x="33" y="-13" width="9" height="26" rx="0" fill="#af873d"/>
+</g>
+<rect x="293" y="204" width="88" height="30" rx="6" fill="#fff"/>
+<text x="337" y="227" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#132f45">470 Ω</text>
+<rect x="368" y="468" width="80" height="30" rx="6" fill="#fff"/>
+<text x="408" y="491" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#132f45">1 kΩ</text>
+<rect x="742" y="469" width="88" height="30" rx="6" fill="#fff"/>
+<text x="786" y="492" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#132f45">10 kΩ</text>
+<rect x="395.5" y="322" width="137" height="30" rx="6" fill="#fff"/>
+<text x="464" y="345" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#195f9f">RB  10 kΩ</text>
+<path stroke="#6a8294" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M434 151 H530"/>
+<circle cx="482" cy="151" r="31" fill="#b03142"/>
+<circle cx="482" cy="151" r="23" fill="#f07175"/>
+<path stroke="#132f45" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M503 129 V173"/>
+<rect x="438" y="66" width="84" height="30" rx="6" fill="#fff"/>
+<text x="480" y="89" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#b03142">LED</text>
+<circle cx="434" cy="185" r="12" fill="#006e69"/>
+<text x="434" y="192" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="18" text-anchor="middle" fill="#fff">A</text>
+<rect x="506" y="202" width="144" height="36" rx="5" fill="#132f45"/>
+<circle cx="530" cy="219" r="16" fill="#aa480c"/>
+<text x="530" y="226" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="19" text-anchor="middle" fill="#fff">C</text>
+<circle cx="578" cy="219" r="16" fill="#195f9f"/>
+<text x="578" y="226" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="19" text-anchor="middle" fill="#fff">B</text>
+<circle cx="626" cy="219" r="16" fill="#132f45"/>
+<text x="626" y="226" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="19" text-anchor="middle" fill="#fff">E</text>
+<path stroke="#132f45" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M515 197 H641"/>
+<rect x="681" y="197" width="186" height="30" rx="6" fill="#fff"/>
+<text x="774" y="220" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#132f45">2N3904 pins</text>
+<rect x="499" y="470" width="158" height="34" rx="7" fill="#476174"/>
+<circle cx="530" cy="487" r="17" fill="#006e69"/>
+<text x="530" y="493" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="15" text-anchor="middle" fill="#fff">ON</text>
+<circle cx="578" cy="487" r="17" fill="#743e86"/>
+<text x="578" y="493" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="15" text-anchor="middle" fill="#fff">S</text>
+<circle cx="626" cy="487" r="17" fill="#132f45"/>
+<text x="626" y="493" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="15" text-anchor="middle" fill="#fff">OFF</text>
+<path stroke="#fff" stroke-width="15" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M578 521 V589 H892 Q914 562 936 589 H1010 V453"/>
+<path stroke="#743e86" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M578 521 V589 H892 Q914 562 936 589 H1010 V453"/>
+<circle cx="578" cy="521" r="8" fill="#743e86"/>
+<circle cx="1010" cy="453" r="8" fill="#743e86"/>
+<path stroke="#195f9f" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M1106 487 L1106 618"/>
+<circle cx="1106" cy="487" r="7" fill="#195f9f"/>
+<circle cx="1106" cy="618" r="7" fill="#195f9f"/>
+<path stroke="#6a8294" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M1010 419 H1106"/>
+<circle cx="1058" cy="419" r="46" fill="#203d50"/>
+<circle cx="1058" cy="419" r="38" fill="#c7d8df"/>
+<path stroke="#6a8294" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M1036 419 H1080 M1058 397 V441"/>
+<path stroke="#fff" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M1080 392 Q1107 419 1080 446"/>
+<rect x="988" y="362" width="26" height="30" rx="6" fill="#fff"/>
+<text x="1001" y="385" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#743e86">+</text>
+<rect x="1103" y="362" width="26" height="30" rx="6" fill="#fff"/>
+<text x="1116" y="385" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#132f45">−</text>
+<rect x="966.5" y="303" width="177" height="30" rx="6" fill="#fff"/>
+<text x="1055" y="326" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#743e86">P4 only</text>
+<rect x="877.5" y="201" width="245" height="30" rx="6" fill="#fff"/>
+<text x="1000" y="224" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#476174">Flat face toward +</text>
+<rect x="701" y="409" width="108" height="30" rx="6" fill="#fff"/>
+<text x="755" y="432" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="22" text-anchor="middle" fill="#476174">SPDT</text>
+<path stroke="#476174" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M710 435 L647 468"/>
+<text x="103" y="30" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="20" text-anchor="start" fill="#b03142">+5 V</text>
+<text x="103" y="676" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="20" text-anchor="start" fill="#195f9f">0 V</text></svg>

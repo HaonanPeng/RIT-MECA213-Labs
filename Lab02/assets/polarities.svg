@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="314" viewBox="0 0 1100 314"><title>polarities</title><rect width="100%" height="100%" rx="14" fill="white"/><rect x="0" y="0" width="1100" height="314" rx="12" fill="#f5f8fa"/>
+<rect x="10" y="10" width="1080" height="294" rx="9" fill="#fff"/>
+<path stroke="#e3eef3" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M544 28 V286"/>
+<text x="270" y="54" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#132f45">2N3904   ·   Flat face toward you</text>
+<g transform="translate(157 155) rotate(0)">
+<path stroke="#6a8294" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-53 0 V94 M0 0 V94 M53 0 V94"/>
+<rect x="-89" y="-79" width="178" height="118" rx="14" fill="#1c3446"/>
+<text x="0" y="-9" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="28" text-anchor="middle" fill="#fff">2N3904</text>
+<circle cx="-53" cy="112" r="22" fill="#132f45"/>
+<text x="-53" y="120" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#fff">E</text>
+<circle cx="0" cy="112" r="22" fill="#195f9f"/>
+<text x="0" y="120" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#fff">B</text>
+<circle cx="53" cy="112" r="22" fill="#aa480c"/>
+<text x="53" y="120" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#fff">C</text>
+</g>
+<text x="301" y="129" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="start" fill="#132f45">1   E</text>
+<text x="378" y="129" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="23" text-anchor="start" fill="#132f45">Emitter</text>
+<text x="301" y="177" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="start" fill="#195f9f">2   B</text>
+<text x="378" y="177" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="23" text-anchor="start" fill="#132f45">Base</text>
+<text x="301" y="225" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="start" fill="#aa480c">3   C</text>
+<text x="378" y="225" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="23" text-anchor="start" fill="#132f45">Collector</text>
+<text x="820" y="54" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="middle" fill="#132f45">Electrolytic capacitor</text>
+<g transform="translate(680 154) rotate(0)">
+<path stroke="#6a8294" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-22 32 V111 M22 32 V90"/>
+<rect x="-53" y="-76" width="106" height="137" rx="12" fill="#23415b"/>
+<rect x="13" y="-74" width="29" height="132" rx="5" fill="#e5ebef"/>
+<text x="27" y="-39" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="25" text-anchor="middle" fill="#132f45">−</text>
+<text x="27" y="-5" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="25" text-anchor="middle" fill="#132f45">−</text>
+<text x="27" y="29" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="25" text-anchor="middle" fill="#132f45">−</text>
+<rect x="-50" y="45" width="100" height="7" rx="2" fill="#748a9a"/>
+<text x="-24" y="-2" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="20" text-anchor="middle" fill="#fff">µF</text>
+<text x="-22" y="139" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="30" text-anchor="middle" fill="#743e86">+</text>
+<text x="22" y="139" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="30" text-anchor="middle" fill="#743e86">−</text>
+</g>
+<path stroke="#6a8294" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M715 137 H789"/>
+<text x="806" y="128" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="start" fill="#132f45">Minus stripe</text>
+<text x="806" y="157" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="22" text-anchor="start" fill="#476174">Negative lead</text>
+<text x="806" y="220" font-family="Arial, Liberation Sans, sans-serif" font-weight="700" font-size="23" text-anchor="start" fill="#743e86">Check polarity</text>
+<text x="806" y="251" font-family="Arial, Liberation Sans, sans-serif" font-weight="500" font-size="22" text-anchor="start" fill="#476174">before power-up</text></svg>
